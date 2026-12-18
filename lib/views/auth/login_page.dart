@@ -59,31 +59,26 @@ class _LoginPageState extends State<LoginPage>
   Widget build(BuildContext context) => ExitGuard(child: _page(context));
 
   Widget _page(BuildContext context) {
+    final top = MediaQuery.of(context).padding.top;
     return Scaffold(
       backgroundColor: context.gb.background,
-      body: SafeArea(
-        child: SingleChildScrollView(
-          padding: EdgeInsets.symmetric(horizontal: 22.w),
-          child: ConstrainedBox(
-            constraints: BoxConstraints(
-                minHeight: MediaQuery.of(context).size.height -
-                    MediaQuery.of(context).padding.vertical),
-            child: FadeTransition(
-              opacity: _fadeAnimation,
-              child: SlideTransition(
-                position: _slideAnimation,
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    SizedBox(height: 48.h),
-                    Center(child: _buildLogo()),
-                    SizedBox(height: 28.h),
-                    _buildWelcomeText(),
-                    SizedBox(height: 32.h),
-                    _buildLoginCard(),
-                    SizedBox(height: 24.h),
-                  ],
-                ),
+      body: SingleChildScrollView(
+        child: ConstrainedBox(
+          constraints:
+              BoxConstraints(minHeight: MediaQuery.of(context).size.height),
+          child: FadeTransition(
+            opacity: _fadeAnimation,
+            child: SlideTransition(
+              position: _slideAnimation,
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  _buildHeader(top),
+                  Padding(
+                    padding: EdgeInsets.fromLTRB(22.w, 28.h, 22.w, 24.h),
+                    child: _buildLoginCard(),
+                  ),
+                ],
               ),
             ),
           ),
@@ -92,8 +87,59 @@ class _LoginPageState extends State<LoginPage>
     );
   }
 
+  /// Bandeau de marque : dégradé vert, halos, logo et message d'accueil.
+  Widget _buildHeader(double top) {
+    return Container(
+      width: double.infinity,
+      clipBehavior: Clip.antiAlias,
+      padding: EdgeInsets.fromLTRB(24.w, top + 40.h, 24.w, 34.h),
+      decoration: BoxDecoration(
+        gradient: const LinearGradient(
+          begin: Alignment.topLeft,
+          end: Alignment.bottomRight,
+          colors: [Color(0xff1DB954), Color(0xff0B6B3A), Color(0xff064E2B)],
+        ),
+        borderRadius: BorderRadius.vertical(bottom: Radius.circular(40.r)),
+      ),
+      child: Stack(
+        clipBehavior: Clip.none,
+        children: [
+          Positioned(
+            right: -90.w,
+            top: -top - 70.h,
+            child: Container(
+              width: 240.w,
+              height: 240.w,
+              decoration: BoxDecoration(
+                  shape: BoxShape.circle,
+                  color: Colors.white.withOpacity(0.08)),
+            ),
+          ),
+          Positioned(
+            left: -70.w,
+            bottom: -90.h,
+            child: Container(
+              width: 190.w,
+              height: 190.w,
+              decoration: BoxDecoration(
+                  shape: BoxShape.circle,
+                  color: Colors.white.withOpacity(0.06)),
+            ),
+          ),
+          Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              _buildLogo(),
+              SizedBox(height: 26.h),
+              _buildWelcomeText(),
+            ],
+          ),
+        ],
+      ),
+    );
+  }
+
   Widget _buildLogo() {
-    final primary = AppTheme.theme.colorScheme.primary;
     return TweenAnimationBuilder(
       duration: const Duration(milliseconds: 800),
       curve: Curves.easeOutBack,
@@ -101,18 +147,23 @@ class _LoginPageState extends State<LoginPage>
       builder: (context, double value, child) => Transform.scale(
         scale: value,
         child: Container(
+          padding: EdgeInsets.all(5.w),
           decoration: BoxDecoration(
-            borderRadius: BorderRadius.circular(26.r),
+            color: Colors.white,
+            borderRadius: BorderRadius.circular(24.r),
             boxShadow: [
               BoxShadow(
-                color: primary.withOpacity(0.35),
+                color: Colors.black.withOpacity(0.25),
                 blurRadius: 24,
                 offset: const Offset(0, 10),
               ),
             ],
           ),
-          child: Image.asset('assets/images/logo/login.png',
-              width: 88.w, height: 88.w),
+          child: ClipRRect(
+            borderRadius: BorderRadius.circular(19.r),
+            child: Image.asset('assets/images/logo/login.png',
+                width: 66.w, height: 66.w),
+          ),
         ),
       ),
     );
@@ -129,8 +180,8 @@ class _LoginPageState extends State<LoginPage>
             saved && first.isNotEmpty ? first : 'login_title'.tr(),
             style: TextStyle(
               fontSize: 30.sp,
-              fontWeight: FontWeight.bold,
-              color: context.gb.text,
+              fontWeight: FontWeight.w800,
+              color: Colors.white,
             ),
           ),
           SizedBox(height: 6.h),
@@ -140,7 +191,7 @@ class _LoginPageState extends State<LoginPage>
                 : 'login_welcome'.tr(),
             style: TextStyle(
               fontSize: 15.sp,
-              color: context.gb.subtext,
+              color: Colors.white.withOpacity(0.82),
             ),
           ),
         ],
@@ -450,7 +501,7 @@ class _LoginPageState extends State<LoginPage>
           style: ElevatedButton.styleFrom(
             backgroundColor: AppTheme.theme.colorScheme.primary,
             shape: RoundedRectangleBorder(
-              borderRadius: BorderRadius.circular(12.r),
+              borderRadius: BorderRadius.circular(16.r),
             ),
             elevation: 0,
             shadowColor: AppTheme.theme.colorScheme.primary.withOpacity(0.5),

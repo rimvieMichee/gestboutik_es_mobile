@@ -3,6 +3,7 @@ import 'package:foodly/widgets/gesboutik/gb_sheets.dart';
 import 'package:foodly/helpers/extensions/string.dart';
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
+import 'package:foodly/widgets/gesboutik/gb_product_visual.dart';
 import 'package:foodly/widgets/gesboutik/gb_colors.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart' hide Trans;
@@ -80,7 +81,7 @@ class ProductsScreen extends StatelessWidget {
                     crossAxisCount: 2,
                     mainAxisSpacing: 14.h,
                     crossAxisSpacing: 14.w,
-                    childAspectRatio: 0.74,
+                    childAspectRatio: 0.78,
                   ),
                   itemCount: items.length,
                   itemBuilder: (context, index) => GbStaggeredItem(
@@ -123,6 +124,7 @@ class _FilterBar extends StatelessWidget {
                   label: Text(e.value),
                   selected: selected,
                   showCheckmark: false,
+                  shape: const StadiumBorder(),
                   onSelected: (_) => controller.filter.value = e.key,
                   selectedColor: primary,
                   backgroundColor: context.gb.surface,
@@ -171,12 +173,13 @@ class _ProductCard extends StatelessWidget {
     return Container(
       decoration: BoxDecoration(
         color: context.gb.surface,
-        borderRadius: BorderRadius.circular(18.r),
+        borderRadius: BorderRadius.circular(22.r),
+        border: Border.all(color: context.gb.border),
         boxShadow: context.gb.shadow,
       ),
       child: Material(
         color: Colors.transparent,
-        borderRadius: BorderRadius.circular(18.r),
+        borderRadius: BorderRadius.circular(22.r),
         clipBehavior: Clip.antiAlias,
         child: InkWell(
           onTap: controller.isManager
@@ -270,12 +273,7 @@ class _ProductCard extends StatelessWidget {
   }
 
   Widget _image(Color primary) {
-    final placeholder = Container(
-      color: primary.withOpacity(0.08),
-      alignment: Alignment.center,
-      child: Icon(LucideIcons.package,
-          size: 34.sp, color: primary.withOpacity(0.45)),
-    );
+    final placeholder = GbProductVisual(name: product.nom);
     if (product.image == null || product.image!.isEmpty) return placeholder;
     return CachedNetworkImage(
       imageUrl: product.image!,

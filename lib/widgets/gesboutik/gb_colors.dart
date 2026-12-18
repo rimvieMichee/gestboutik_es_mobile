@@ -38,39 +38,58 @@ class GbColors {
 
   static const _dark = GbColors._(
     isDark: true,
-    background: Color(0xff121315),
-    surface: Color(0xff1D1E21),
-    border: Color(0xff2B2D31),
-    fill: Color(0xff26282C),
-    skeleton: Color(0xff2B2D31),
-    text: Color(0xffECECEC),
-    subtext: Color(0xff9AA0A6),
+    background: Color(0xff0E1210),
+    surface: Color(0xff171C19),
+    border: Color(0xff26302B),
+    fill: Color(0xff1F2622),
+    skeleton: Color(0xff26302B),
+    text: Color(0xffEAF1ED),
+    subtext: Color(0xff94A39B),
   );
 
   static final _light = GbColors._(
     isDark: false,
-    background: const Color(0xffFAFAFA),
+    background: const Color(0xffF4F7F5),
     surface: Colors.white,
-    border: Colors.grey.shade200,
-    fill: const Color(0xffF3F4F6),
-    skeleton: Colors.grey.shade300,
-    text: Colors.black87,
-    subtext: Colors.grey.shade600,
+    border: const Color(0xffE5EBE7),
+    fill: const Color(0xffEFF3F1),
+    skeleton: const Color(0xffDDE5E0),
+    text: const Color(0xff10201A),
+    subtext: const Color(0xff66756D),
   );
 
   static GbColors of(BuildContext context) =>
       Theme.of(context).brightness == Brightness.dark ? _dark : _light;
+
+  /// Vert de marque et sa version profonde (dégradés, bandeaux).
+  static const Color brand = Color(0xff16A34A);
+  static const Color brandDeep = Color(0xff0B6B3A);
+  static const Color brandDarkest = Color(0xff064E2B);
+
+  /// Dégradé signature : cartes d'en-tête, bouton central, avatars.
+  static const LinearGradient brandGradient = LinearGradient(
+    begin: Alignment.topLeft,
+    end: Alignment.bottomRight,
+    colors: [Color(0xff1DB954), Color(0xff0B6B3A)],
+  );
+
+  /// Couleurs d'état (stock, crédit, erreurs).
+  static const Color warning = Color(0xffF59E0B);
+  static const Color danger = Color(0xffEF4444);
 
   /// Ombre douce des cartes (absente en sombre, où le contraste suffit).
   List<BoxShadow> get shadow => isDark
       ? const []
       : [
           BoxShadow(
-            color: Colors.black.withOpacity(0.05),
-            blurRadius: 10,
-            offset: const Offset(0, 4),
+            color: const Color(0xff0B3D24).withOpacity(0.06),
+            blurRadius: 18,
+            offset: const Offset(0, 8),
           ),
         ];
+
+  /// Rayon commun des cartes.
+  static const double radius = 20;
 }
 
 extension GbThemeContext on BuildContext {

@@ -47,24 +47,25 @@ class AppBottomNavBar extends StatelessWidget {
       child: AnimatedContainer(
         duration: const Duration(milliseconds: 220),
         curve: Curves.easeOutCubic,
-        width: 60,
-        height: 60,
+        width: 62,
+        height: 62,
         decoration: BoxDecoration(
-          color: active ? primary : c.surface,
+          gradient: active
+              ? GbColors.brandGradient
+              : LinearGradient(colors: [c.surface, c.surface]),
           shape: BoxShape.circle,
-          border: Border.all(
-            color: active ? primary : primary.withOpacity(0.35),
-            width: 2.5,
-          ),
+          // Anneau de la couleur du fond : le bouton « découpe » la barre.
+          border: Border.all(color: c.background, width: 5),
           boxShadow: [
             BoxShadow(
-              color: primary.withOpacity(active ? 0.38 : 0.16),
-              blurRadius: 16,
-              offset: const Offset(0, 6),
+              color: GbColors.brandDeep.withOpacity(active ? 0.40 : 0.18),
+              blurRadius: 18,
+              offset: const Offset(0, 8),
             ),
           ],
         ),
-        child: Icon(item.icon, size: 26, color: active ? Colors.white : primary),
+        child: Icon(item.icon,
+            size: 26, color: active ? Colors.white : GbColors.brand),
       ),
     );
   }
@@ -85,12 +86,13 @@ class AppBottomNavBar extends StatelessWidget {
         height: 66,
         decoration: BoxDecoration(
           color: c.surface,
-          borderRadius: BorderRadius.circular(24),
+          borderRadius: BorderRadius.circular(28),
+          border: Border.all(color: c.border),
           boxShadow: [
             BoxShadow(
-              color: Colors.black.withOpacity(0.10),
-              blurRadius: 20,
-              offset: const Offset(0, 8),
+              color: const Color(0xff0B3D24).withOpacity(c.isDark ? 0.5 : 0.14),
+              blurRadius: 28,
+              offset: const Offset(0, 10),
             ),
           ],
         ),
@@ -123,8 +125,8 @@ class AppBottomNavBar extends StatelessWidget {
                   child: Container(
                     margin: const EdgeInsets.symmetric(horizontal: 2),
                     decoration: BoxDecoration(
-                      color: primary.withOpacity(0.10),
-                      borderRadius: BorderRadius.circular(18),
+                      color: primary.withOpacity(c.isDark ? 0.18 : 0.12),
+                      borderRadius: BorderRadius.circular(22),
                     ),
                   ),
                 ),

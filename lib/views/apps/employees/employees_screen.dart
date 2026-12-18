@@ -479,7 +479,8 @@ class _EmployeeTile extends StatelessWidget {
     return Container(
       decoration: BoxDecoration(
         color: context.gb.surface,
-        borderRadius: BorderRadius.circular(16.r),
+        borderRadius: BorderRadius.circular(20.r),
+        border: Border.all(color: context.gb.border),
         boxShadow: context.gb.shadow,
       ),
       child: Material(

@@ -111,8 +111,6 @@ class _ProductFormScreenState extends State<ProductFormScreen> {
     );
     if (!ok || !mounted) return;
     final nom = _nom.text.trim();
-    // pop() direct : Get.back() fermerait d'abord un éventuel snackbar ouvert
-    // au lieu de quitter la page.
     Navigator.of(context).pop();
     appSnackbar(
       heading: _isEdit ? 'product_updated'.tr() : 'product_added'.tr(),
@@ -256,7 +254,8 @@ class _ProductFormScreenState extends State<ProductFormScreen> {
       padding: EdgeInsets.all(16.w),
       decoration: BoxDecoration(
         color: context.gb.surface,
-        borderRadius: BorderRadius.circular(18.r),
+        borderRadius: BorderRadius.circular(20.r),
+        border: Border.all(color: context.gb.border),
         boxShadow: context.gb.shadow,
       ),
       child: Column(
@@ -285,7 +284,6 @@ class _ProductFormScreenState extends State<ProductFormScreen> {
     );
   }
 
-  /// Marge calculée en direct à partir des deux prix saisis.
   Widget _margin() {
     return ListenableBuilder(
       listenable: Listenable.merge([_prixVente, _prixAchat]),

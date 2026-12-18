@@ -8,19 +8,19 @@ import 'package:foodly/helpers/theme/app_style.dart' as legacy;
 class GbTheme {
   GbTheme._();
 
-  static final Color brand = Colors.green.shade600;
+  static const Color brand = Color(0xff16A34A);
 
   static ThemeData light() => _build(legacy.AppTheme.lightTheme, dark: false);
   static ThemeData dark() => _build(legacy.AppTheme.darkTheme, dark: true);
 
   static ThemeData _build(ThemeData base, {required bool dark}) {
-    final background = dark ? const Color(0xff121315) : const Color(0xffFAFAFA);
-    final surface = dark ? const Color(0xff1D1E21) : Colors.white;
-    final border = dark ? const Color(0xff2B2D31) : Colors.grey.shade200;
-    final fill = dark ? const Color(0xff26282C) : const Color(0xffF3F4F6);
-    final text = dark ? const Color(0xffECECEC) : Colors.black87;
-    final subtext = dark ? const Color(0xff9AA0A6) : Colors.grey.shade600;
-    final disabled = dark ? const Color(0xff3A3D42) : Colors.grey.shade300;
+    final background = dark ? const Color(0xff0E1210) : const Color(0xffF4F7F5);
+    final surface = dark ? const Color(0xff171C19) : Colors.white;
+    final border = dark ? const Color(0xff26302B) : const Color(0xffE5EBE7);
+    final fill = dark ? const Color(0xff1F2622) : const Color(0xffEFF3F1);
+    final text = dark ? const Color(0xffEAF1ED) : const Color(0xff10201A);
+    final subtext = dark ? const Color(0xff94A39B) : const Color(0xff66756D);
+    final disabled = dark ? const Color(0xff2F3833) : const Color(0xffD5DDD8);
 
     final scheme = base.colorScheme.copyWith(
       primary: brand,
@@ -34,7 +34,7 @@ class GbTheme {
     );
 
     final shape =
-        RoundedRectangleBorder(borderRadius: BorderRadius.circular(14));
+        RoundedRectangleBorder(borderRadius: BorderRadius.circular(16));
     const buttonText = TextStyle(fontWeight: FontWeight.w700, fontSize: 15);
 
     return base.copyWith(
@@ -87,6 +87,23 @@ class GbTheme {
         foregroundColor: Colors.white,
       ),
       inputDecorationTheme: InputDecorationTheme(
+        filled: true,
+        fillColor: fill,
+        contentPadding:
+            const EdgeInsets.symmetric(horizontal: 16, vertical: 15),
+        border: OutlineInputBorder(
+            borderRadius: BorderRadius.circular(16), borderSide: BorderSide.none),
+        enabledBorder: OutlineInputBorder(
+            borderRadius: BorderRadius.circular(16), borderSide: BorderSide.none),
+        focusedBorder: OutlineInputBorder(
+            borderRadius: BorderRadius.circular(16),
+            borderSide: BorderSide(color: brand, width: 1.6)),
+        errorBorder: OutlineInputBorder(
+            borderRadius: BorderRadius.circular(16),
+            borderSide: const BorderSide(color: Color(0xffEF4444))),
+        focusedErrorBorder: OutlineInputBorder(
+            borderRadius: BorderRadius.circular(16),
+            borderSide: const BorderSide(color: Color(0xffEF4444), width: 1.6)),
         hintStyle: TextStyle(color: subtext),
         labelStyle: TextStyle(color: subtext),
         floatingLabelStyle: TextStyle(color: brand),
@@ -96,6 +113,7 @@ class GbTheme {
       chipTheme: base.chipTheme.copyWith(
         backgroundColor: surface,
         selectedColor: brand,
+        shape: const StadiumBorder(),
         side: BorderSide(color: border),
         labelStyle: TextStyle(color: text),
       ),

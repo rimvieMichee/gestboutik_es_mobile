@@ -388,5 +388,9 @@
   "exit_title": "Quit SELIO?",
   "exit_body": "The app will close. You stay signed in: you'll find it just as you left it.",
   "exit_confirm": "Quit",
-  "exit_stay": "Stay"
+  "exit_stay": "Stay",
+  "dark_mode": "Dark mode",
+  "settings_preferences": "Preferences",
+  "settings_activity": "Activity",
+  "settings_account": "Account"
 }

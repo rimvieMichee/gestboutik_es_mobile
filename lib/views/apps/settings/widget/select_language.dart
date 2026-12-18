@@ -35,7 +35,7 @@ class SelectLanguageScreen extends StatelessWidget {
                 () => Container(
                   decoration: BoxDecoration(
                     color: c.surface,
-                    borderRadius: BorderRadius.circular(16.r),
+                    borderRadius: BorderRadius.circular(20.r),
                     border: c.isDark ? Border.all(color: c.border) : null,
                     boxShadow: c.shadow,
                   ),

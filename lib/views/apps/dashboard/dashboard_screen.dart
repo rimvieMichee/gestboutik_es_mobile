@@ -76,7 +76,6 @@ class _DashboardScreenState extends State<DashboardScreen> {
               physics: const AlwaysScrollableScrollPhysics(),
               slivers: [
                 _sliver(_buildTotals(controller), top: 20),
-                _sliver(_buildWeekCard(controller), top: 12),
                 if (controller.hasLoaded && controller.creditDu > 0)
                   _sliver(_buildCreditCard(controller), top: 14),
                 _sliver(_buildPeriodSection(controller), top: 26),
@@ -208,20 +207,18 @@ class _DashboardScreenState extends State<DashboardScreen> {
 
   BoxDecoration get _cardDecoration => BoxDecoration(
         color: context.gb.surface,
-        borderRadius: BorderRadius.circular(16.r),
-        border: context.gb.isDark ? Border.all(color: context.gb.border) : null,
+        borderRadius: BorderRadius.circular(20.r),
+        border: Border.all(color: context.gb.border),
         boxShadow: context.gb.shadow,
       );
 
   // ---------------------------------------------------- totaux jour/mois/année
 
+  /// En-tête de l'accueil : carte « Aujourd'hui » en dégradé de marque (chiffre
+  /// d'affaires du jour, nombre de ventes, semaine en cours et variation), puis
+  /// les totaux du mois et de l'année.
   Widget _buildTotals(DashboardController c) {
     final title = c.isManager ? 'dash_shop_sales'.tr() : 'dash_my_sales'.tr();
-    final items = [
-      ('today'.tr(), LucideIcons.sun, c.today),
-      ('this_month'.tr(), LucideIcons.calendarDays, c.month),
-      ('this_year'.tr(), LucideIcons.calendarRange, c.year),
-    ];
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
@@ -230,128 +227,201 @@ class _DashboardScreenState extends State<DashboardScreen> {
             Expanded(
               child: Text(title,
                   style: TextStyle(
-                      fontSize: 16.sp,
-                      fontWeight: FontWeight.bold,
+                      fontSize: 17.sp,
+                      fontWeight: FontWeight.w700,
                       color: context.gb.text)),
             ),
             const _LiveBadge(),
           ],
         ),
         SizedBox(height: 12.h),
+        _buildHero(c),
+        SizedBox(height: 12.h),
         Row(
           children: [
-            for (var i = 0; i < items.length; i++) ...[
-              if (i > 0) SizedBox(width: 10.w),
-              Expanded(
-                child: _totalCard(items[i].$1, items[i].$2, items[i].$3,
-                    loading: !c.hasLoaded),
-              ),
-            ],
+            Expanded(
+              child: _totalCard('this_month'.tr(), LucideIcons.calendarDays,
+                  c.month, loading: !c.hasLoaded),
+            ),
+            SizedBox(width: 12.w),
+            Expanded(
+              child: _totalCard('this_year'.tr(), LucideIcons.calendarRange,
+                  c.year, loading: !c.hasLoaded),
+            ),
           ],
         ),
       ],
     );
   }
 
-  // ------------------------------------------------------ semaine en cours
-
-  Widget _buildWeekCard(DashboardController c) {
-    final primary = AppTheme.theme.colorScheme.primary;
+  Widget _buildHero(DashboardController c) {
     final p = Period.week(DateTime.now());
     final f = DateFormat('d MMM', LocalStorage.dateLocale);
     final range = '${f.format(p.start)} – ${f.format(p.end)}';
     final now = c.week.chiffreAffaires;
     final before = c.lastWeek.chiffreAffaires;
-    // Variation par rapport à la semaine dernière (absente s'il n'y avait rien).
     final delta = before > 0 ? (now - before) / before * 100 : null;
     final up = delta != null && delta >= 0;
-    final chipColor = up ? const Color(0xff16A34A) : const Color(0xffDC2626);
+    final loading = !c.hasLoaded;
+    final white = Colors.white;
+    final soft = Colors.white.withOpacity(0.78);
+    Widget bone(String t, double size, {FontWeight w = FontWeight.w800}) =>
+        GbTextBone(t, style: TextStyle(fontSize: size, fontWeight: w));
     return Container(
       width: double.infinity,
-      padding: EdgeInsets.all(16.w),
-      decoration: _cardDecoration,
-      child: Row(
-        children: [
-          Container(
-            padding: EdgeInsets.all(10.w),
-            decoration: BoxDecoration(
-              color: primary.withOpacity(0.12),
-              borderRadius: BorderRadius.circular(13.r),
-            ),
-            child: Icon(LucideIcons.calendarClock, size: 22.sp, color: primary),
+      clipBehavior: Clip.antiAlias,
+      decoration: BoxDecoration(
+        gradient: GbColors.brandGradient,
+        borderRadius: BorderRadius.circular(26.r),
+        boxShadow: [
+          BoxShadow(
+            color: GbColors.brandDeep.withOpacity(0.28),
+            blurRadius: 24,
+            offset: const Offset(0, 12),
           ),
-          SizedBox(width: 14.w),
-          Expanded(
+        ],
+      ),
+      child: Stack(
+        children: [
+          Positioned(
+            right: -40.w,
+            top: -50.h,
+            child: Container(
+              width: 170.w,
+              height: 170.w,
+              decoration: BoxDecoration(
+                  shape: BoxShape.circle,
+                  color: Colors.white.withOpacity(0.10)),
+            ),
+          ),
+          Positioned(
+            right: 40.w,
+            bottom: -70.h,
+            child: Container(
+              width: 140.w,
+              height: 140.w,
+              decoration: BoxDecoration(
+                  shape: BoxShape.circle,
+                  color: Colors.white.withOpacity(0.07)),
+            ),
+          ),
+          Padding(
+            padding: EdgeInsets.fromLTRB(20.w, 18.h, 20.w, 18.h),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text('week_revenue'.tr(),
-                    style: TextStyle(
-                        fontSize: 12.5.sp, color: context.gb.subtext)),
-                SizedBox(height: 3.h),
-                if (!c.hasLoaded)
-                  Align(
-                    alignment: Alignment.centerLeft,
-                    child: SizedBox(
-                      width: 170.w,
-                      child: GbTextBone('000 000 FCFA',
-                          style: TextStyle(
-                              fontSize: 22.sp, fontWeight: FontWeight.w800)),
-                    ),
-                  )
+                Row(
+                  children: [
+                    Icon(LucideIcons.sun, size: 16.sp, color: soft),
+                    SizedBox(width: 8.w),
+                    Text('today'.tr(),
+                        style: TextStyle(
+                            fontSize: 13.sp,
+                            fontWeight: FontWeight.w600,
+                            color: soft)),
+                  ],
+                ),
+                SizedBox(height: 8.h),
+                if (loading)
+                  Opacity(opacity: 0.5, child: bone('000 000 FCFA', 32.sp))
                 else
                   FittedBox(
                     fit: BoxFit.scaleDown,
                     alignment: Alignment.centerLeft,
-                    child: Text(formatFcfa(now),
+                    child: Text(formatFcfa(c.today.chiffreAffaires),
                         style: TextStyle(
-                            fontSize: 22.sp,
+                            fontSize: 32.sp,
                             fontWeight: FontWeight.w800,
-                            color: context.gb.text)),
+                            color: white,
+                            height: 1.1)),
                   ),
-                SizedBox(height: 3.h),
-                if (!c.hasLoaded)
-                  Row(
-                    children: [
-                      Text('$range · ',
-                          style: TextStyle(
-                              fontSize: 11.5.sp, color: context.gb.subtext)),
-                      GbTextBone('0 ventes',
-                          style: TextStyle(fontSize: 11.5.sp)),
-                    ],
-                  )
+                SizedBox(height: 4.h),
+                if (loading)
+                  Opacity(opacity: 0.5, child: bone('0 ventes', 12.5.sp, w: FontWeight.w500))
                 else
                   Text(
-                    '$range · ${(c.week.nombreVentes > 1 ? 'n_sales_other' : 'n_sales_one').trp({
-                          'n': '${c.week.nombreVentes}'
-                        })}',
-                    style:
-                        TextStyle(fontSize: 11.5.sp, color: context.gb.subtext),
+                    (c.today.nombreVentes > 1 ? 'n_sales_other' : 'n_sales_one')
+                        .trp({'n': '${c.today.nombreVentes}'}),
+                    style: TextStyle(fontSize: 12.5.sp, color: soft),
                   ),
+                SizedBox(height: 16.h),
+                Container(
+                  padding:
+                      EdgeInsets.symmetric(horizontal: 14.w, vertical: 12.h),
+                  decoration: BoxDecoration(
+                    color: Colors.black.withOpacity(0.16),
+                    borderRadius: BorderRadius.circular(16.r),
+                  ),
+                  child: Row(
+                    children: [
+                      Icon(LucideIcons.calendarClock,
+                          size: 20.sp, color: soft),
+                      SizedBox(width: 12.w),
+                      Expanded(
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text('week_revenue'.tr(),
+                                style: TextStyle(
+                                    fontSize: 11.5.sp, color: soft)),
+                            SizedBox(height: 2.h),
+                            if (loading)
+                              Opacity(
+                                  opacity: 0.5,
+                                  child: bone('000 000 FCFA', 16.sp))
+                            else
+                              FittedBox(
+                                fit: BoxFit.scaleDown,
+                                alignment: Alignment.centerLeft,
+                                child: Text(formatFcfa(now),
+                                    style: TextStyle(
+                                        fontSize: 16.sp,
+                                        fontWeight: FontWeight.w800,
+                                        color: white)),
+                              ),
+                            Text(range,
+                                style: TextStyle(
+                                    fontSize: 11.sp,
+                                    color: Colors.white.withOpacity(0.6))),
+                          ],
+                        ),
+                      ),
+                      if (delta != null)
+                        Container(
+                          padding: EdgeInsets.symmetric(
+                              horizontal: 10.w, vertical: 6.h),
+                          decoration: BoxDecoration(
+                            color: Colors.white,
+                            borderRadius: BorderRadius.circular(20.r),
+                          ),
+                          child: Row(
+                            mainAxisSize: MainAxisSize.min,
+                            children: [
+                              Icon(
+                                  up
+                                      ? LucideIcons.trendingUp
+                                      : LucideIcons.trendingDown,
+                                  size: 14.sp,
+                                  color: up
+                                      ? GbColors.brandDeep
+                                      : const Color(0xffDC2626)),
+                              SizedBox(width: 4.w),
+                              Text('${up ? '+' : ''}${delta.round()} %',
+                                  style: TextStyle(
+                                      fontSize: 12.sp,
+                                      fontWeight: FontWeight.w800,
+                                      color: up
+                                          ? GbColors.brandDeep
+                                          : const Color(0xffDC2626))),
+                            ],
+                          ),
+                        ),
+                    ],
+                  ),
+                ),
               ],
             ),
           ),
-          if (delta != null)
-            Container(
-              padding: EdgeInsets.symmetric(horizontal: 9.w, vertical: 5.h),
-              decoration: BoxDecoration(
-                color: chipColor.withOpacity(0.12),
-                borderRadius: BorderRadius.circular(20.r),
-              ),
-              child: Row(
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  Icon(up ? LucideIcons.trendingUp : LucideIcons.trendingDown,
-                      size: 14.sp, color: chipColor),
-                  SizedBox(width: 4.w),
-                  Text('${up ? '+' : ''}${delta.round()} %',
-                      style: TextStyle(
-                          fontSize: 12.sp,
-                          fontWeight: FontWeight.w800,
-                          color: chipColor)),
-                ],
-              ),
-            ),
         ],
       ),
     );
@@ -947,7 +1017,8 @@ class _DashboardScreenState extends State<DashboardScreen> {
       margin: EdgeInsets.only(bottom: 12.h),
       decoration: BoxDecoration(
         color: context.gb.surface,
-        borderRadius: BorderRadius.circular(14.r),
+        borderRadius: BorderRadius.circular(20.r),
+        border: Border.all(color: context.gb.border),
         boxShadow: context.gb.shadow,
       ),
       child: Material(

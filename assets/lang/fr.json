@@ -397,5 +397,9 @@
   "exit_title": "Quitter SELIO ?",
   "exit_body": "L'application va se fermer. Vous restez connecté : vous la retrouverez telle que vous l'avez laissée.",
   "exit_confirm": "Quitter",
-  "exit_stay": "Rester"
+  "exit_stay": "Rester",
+  "dark_mode": "Mode sombre",
+  "settings_preferences": "Préférences",
+  "settings_activity": "Activité",
+  "settings_account": "Compte"
 }

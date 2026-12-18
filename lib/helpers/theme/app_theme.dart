@@ -36,7 +36,7 @@ class AppTheme {
   static ThemeData plantLightTheme = createTheme(
     ColorScheme.fromSeed(
       seedColor: Color(0xff009900),
-      primary: Colors.green.shade600,
+      primary: const Color(0xff16A34A),
       onPrimary: Color(0xffffffff),
       primaryContainer: Color(0xff08c002),
       error: Color(0xffFF0000),
@@ -47,7 +47,7 @@ class AppTheme {
   static ThemeData plantDarkTheme = createTheme(
     ColorScheme.fromSeed(
       seedColor: Color(0xff00ff00),
-      primary: Colors.green.shade600,
+      primary: const Color(0xff16A34A),
       // primary: Color(0xff40826D),
       onPrimary: Color(0xffffffff),
       error: Color(0xffFF0000),

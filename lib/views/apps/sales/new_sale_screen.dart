@@ -1,6 +1,7 @@
 import 'package:foodly/helpers/extensions/string.dart';
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
+import 'package:foodly/widgets/gesboutik/gb_product_visual.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart' hide Trans;
 import 'package:lucide_icons/lucide_icons.dart';
@@ -248,7 +249,7 @@ class _SaleProductCard extends StatelessWidget {
       clipBehavior: Clip.antiAlias,
       decoration: BoxDecoration(
         color: c.surface,
-        borderRadius: BorderRadius.circular(18.r),
+        borderRadius: BorderRadius.circular(20.r),
         border: Border.all(
           color:
               selected ? primary : (c.isDark ? c.border : Colors.transparent),
@@ -352,12 +353,7 @@ class _SaleProductCard extends StatelessWidget {
   }
 
   Widget _image(Color primary) {
-    final placeholder = Container(
-      color: primary.withOpacity(0.08),
-      alignment: Alignment.center,
-      child: Icon(LucideIcons.package,
-          size: 34.sp, color: primary.withOpacity(0.45)),
-    );
+    final placeholder = GbProductVisual(name: product.nom);
     if (product.image == null || product.image!.isEmpty) return placeholder;
     return CachedNetworkImage(
       imageUrl: product.image!,

@@ -68,8 +68,6 @@ class DailyReportScreen extends StatelessWidget {
     );
   }
 
-  /// Même mise en page que le rapport : libellés, icônes et cartes réels,
-  /// seules les valeurs et le détail des ventes brillent.
   Widget _loadingBody(BuildContext context) {
     final head = TextStyle(fontSize: 15.sp, fontWeight: FontWeight.bold);
     return Column(
@@ -118,7 +116,8 @@ class DailyReportScreen extends StatelessWidget {
             padding: EdgeInsets.all(24.w),
             decoration: BoxDecoration(
               color: context.gb.surface,
-              borderRadius: BorderRadius.circular(16.r),
+              borderRadius: BorderRadius.circular(20.r),
+              border: Border.all(color: context.gb.border),
               boxShadow: context.gb.shadow,
             ),
             child: Text(
@@ -141,7 +140,6 @@ class DailyReportScreen extends StatelessWidget {
     );
   }
 
-  /// Invite à renseigner son numéro, qui figure en en-tête du PDF.
   Widget _phoneHint(BuildContext context) {
     const color = Colors.orange;
     return Container(
@@ -219,7 +217,6 @@ class _ScopeToggle extends StatelessWidget {
   }
 }
 
-/// Détail du rapport consolidé : chiffre d'affaires et crédit de chaque boutique.
 class _ShopBreakdown extends StatelessWidget {
   final List<ReportShop> shops;
   const _ShopBreakdown({required this.shops});
@@ -233,7 +230,7 @@ class _ShopBreakdown extends StatelessWidget {
       padding: EdgeInsets.all(14.w),
       decoration: BoxDecoration(
         color: c.surface,
-        borderRadius: BorderRadius.circular(16.r),
+        borderRadius: BorderRadius.circular(20.r),
         border: c.isDark ? Border.all(color: c.border) : null,
         boxShadow: c.shadow,
       ),
@@ -285,9 +282,6 @@ class _ShopBreakdown extends StatelessWidget {
   }
 }
 
-/// Jour / Semaine / Mois / Année / Période libre.
-/// Carte d'une vente en chargement : même structure que [_SaleCard] (numéro,
-/// heure et vendeur, statut, lignes de produits, total).
 class _SaleCardSkeleton extends StatelessWidget {
   const _SaleCardSkeleton();
 
@@ -309,7 +303,7 @@ class _SaleCardSkeleton extends StatelessWidget {
       padding: EdgeInsets.all(14.w),
       decoration: BoxDecoration(
         color: context.gb.surface,
-        borderRadius: BorderRadius.circular(16.r),
+        borderRadius: BorderRadius.circular(20.r),
         border: context.gb.isDark ? Border.all(color: context.gb.border) : null,
         boxShadow: context.gb.shadow,
       ),
@@ -424,8 +418,6 @@ class _DateBar extends StatelessWidget {
     }
   }
 
-  /// Le libellé ouvre le bon sélecteur : un jour pour jour/semaine/mois/année
-  /// (la période qui le contient), ou début et fin pour une plage libre.
   Future<void> _pick(BuildContext context) async {
     final period = controller.period.value;
     if (period.kind == PeriodKind.custom) {
@@ -468,7 +460,7 @@ class _DateBar extends StatelessWidget {
         padding: EdgeInsets.all(10.w),
         decoration: BoxDecoration(
           color: context.gb.surface,
-          borderRadius: BorderRadius.circular(16.r),
+          borderRadius: BorderRadius.circular(20.r),
           border:
               context.gb.isDark ? Border.all(color: context.gb.border) : null,
           boxShadow: context.gb.shadow,
@@ -563,7 +555,7 @@ class _SummaryCard extends StatelessWidget {
       padding: EdgeInsets.all(16.w),
       decoration: BoxDecoration(
         color: context.gb.surface,
-        borderRadius: BorderRadius.circular(16.r),
+        borderRadius: BorderRadius.circular(20.r),
         border: context.gb.isDark ? Border.all(color: context.gb.border) : null,
         boxShadow: context.gb.shadow,
       ),
@@ -630,7 +622,7 @@ class _SaleCard extends StatelessWidget {
       padding: EdgeInsets.all(14.w),
       decoration: BoxDecoration(
         color: context.gb.surface,
-        borderRadius: BorderRadius.circular(14.r),
+        borderRadius: BorderRadius.circular(20.r),
         border: context.gb.isDark ? Border.all(color: context.gb.border) : null,
         boxShadow: context.gb.shadow,
       ),

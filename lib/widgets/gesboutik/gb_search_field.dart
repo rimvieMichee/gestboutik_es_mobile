@@ -15,7 +15,7 @@ class GbSearchField extends StatelessWidget {
   Widget build(BuildContext context) {
     final primary = AppTheme.theme.colorScheme.primary;
     OutlineInputBorder border(Color c, [double w = 1]) => OutlineInputBorder(
-          borderRadius: BorderRadius.circular(14.r),
+          borderRadius: BorderRadius.circular(16.r),
           borderSide: BorderSide(color: c, width: w),
         );
     return TextField(
@@ -30,7 +30,7 @@ class GbSearchField extends StatelessWidget {
             Icon(LucideIcons.search, color: context.gb.subtext, size: 20.sp),
         filled: true,
         fillColor: context.gb.surface,
-        contentPadding: EdgeInsets.symmetric(vertical: 13.h),
+        contentPadding: EdgeInsets.symmetric(vertical: 14.h),
         border: border(context.gb.border),
         enabledBorder: border(context.gb.border),
         focusedBorder: border(primary, 1.5),

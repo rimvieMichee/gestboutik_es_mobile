@@ -49,7 +49,6 @@ class ArchivedProductsScreen extends StatelessWidget {
                   product: product,
                   onRestore: () async {
                     await controller.restore(product);
-                    // La liste principale doit réafficher le produit.
                     if (Get.isRegistered<ProductsController>()) {
                       Get.find<ProductsController>().loadProducts(silent: true);
                     }
@@ -87,7 +86,7 @@ class _ArchivedTile extends StatelessWidget {
       padding: EdgeInsets.all(12.w),
       decoration: BoxDecoration(
         color: c.surface,
-        borderRadius: BorderRadius.circular(16.r),
+        borderRadius: BorderRadius.circular(20.r),
         border: c.isDark ? Border.all(color: c.border) : null,
         boxShadow: c.shadow,
       ),

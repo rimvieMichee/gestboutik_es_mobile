@@ -82,7 +82,8 @@ class EmployeeDetailScreen extends StatelessWidget {
 
   BoxDecoration _card(BuildContext context) => BoxDecoration(
         color: context.gb.surface,
-        borderRadius: BorderRadius.circular(18.r),
+        borderRadius: BorderRadius.circular(20.r),
+        border: Border.all(color: context.gb.border),
         boxShadow: context.gb.shadow,
       );
 

@@ -241,7 +241,7 @@ class _SaleTile extends StatelessWidget {
         padding: EdgeInsets.all(14.w),
         decoration: BoxDecoration(
           color: context.gb.surface,
-          borderRadius: BorderRadius.circular(12.r),
+          borderRadius: BorderRadius.circular(20.r),
           border:
               context.gb.isDark ? Border.all(color: context.gb.border) : null,
           boxShadow: context.gb.shadow,
