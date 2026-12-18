@@ -54,7 +54,7 @@ class SettingScreen extends StatelessWidget {
           body: Obx(() => controller.isLoading.value
               ? const Center(child: CircularProgressIndicator())
               : ListView(
-                  padding: EdgeInsets.fromLTRB(20.w, 18.h, 20.w, 120.h),
+                  padding: EdgeInsets.fromLTRB(20.w, 18.h, 20.w, 24.h),
                   children: [
                     GbStaggeredItem(index: 0, child: _header(c)),
                     SizedBox(height: 22.h),

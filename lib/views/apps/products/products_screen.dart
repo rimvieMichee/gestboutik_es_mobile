@@ -76,7 +76,7 @@ class ProductsScreen extends StatelessWidget {
                 child: GridView.builder(
                   physics: const AlwaysScrollableScrollPhysics(),
                   padding: EdgeInsets.fromLTRB(
-                      16.w, 6.h, 16.w, controller.isManager ? 180.h : 24.h),
+                      16.w, 6.h, 16.w, controller.isManager ? 96.h : 24.h),
                   gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
                     crossAxisCount: 2,
                     mainAxisSpacing: 14.h,

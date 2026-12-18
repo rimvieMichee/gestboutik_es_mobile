@@ -49,22 +49,11 @@ void main() {
       await wait(t, 3);
       await shot(t, names[i]);
     }
-    Get.offAllNamed('/dashboard', arguments: {'tab': 5});
+    // Écrans secondaires.
+    Get.offAllNamed('/dashboard', arguments: {'tab': 4});
     await wait(t, 2);
-    await t.tap(find.byWidgetPredicate((w) => w is CupertinoSwitch || w is Switch).first);
-    await wait(t, 2);
-    await shot(t, '08_reglages_sombre');
-    for (final e in {0: '09_accueil_sombre', 1: '10_produits_sombre'}.entries) {
-      Get.offAllNamed('/dashboard', arguments: {'tab': e.key});
-      await wait(t, 3);
-      await shot(t, e.value);
-    }
-    Get.offAllNamed('/dashboard', arguments: {'tab': 5});
-    await wait(t, 2);
-    await t.tap(find.byWidgetPredicate((w) => w is CupertinoSwitch || w is Switch).first);
-    await wait(t, 2);
-    for (final entry in {'Historique des ventes': '06_historique', 'Rapport du jour': '07_rapport'}.entries) {
-      final f = find.textContaining(entry.key.split(' ').first);
+    for (final entry in {'Rapport': '07_rapport', 'archiv': '11_archives', 'Historique': '06_historique'}.entries) {
+      final f = find.textContaining(entry.key);
       if (f.evaluate().isNotEmpty) {
         await t.tap(f.first, warnIfMissed: false);
         await wait(t, 3);
@@ -73,5 +62,29 @@ void main() {
         await wait(t, 1);
       }
     }
+    Get.offAllNamed('/dashboard', arguments: {'tab': 1});
+    await wait(t, 3);
+    await t.tap(find.text('Biscuits au beurre').first, warnIfMissed: false);
+    await wait(t, 3);
+    await shot(t, '12_formulaire_produit');
+    Get.back();
+    await wait(t, 1);
+    Get.offAllNamed('/dashboard', arguments: {'tab': 3});
+    await wait(t, 3);
+    await t.tap(find.text('Awa Kaboré').first, warnIfMissed: false);
+    await wait(t, 3);
+    await shot(t, '13_employe');
+    Get.back();
+    await wait(t, 1);
+    Get.toNamed('/sales-history');
+    await wait(t, 3);
+    await t.tap(find.textContaining('VENTE-').first, warnIfMissed: false);
+    await wait(t, 3);
+    await shot(t, '14_detail_vente');
+    Get.offAllNamed('/dashboard', arguments: {'tab': 0});
+    await wait(t, 3);
+    await t.tap(find.byIcon(Icons.unfold_more).first, warnIfMissed: false);
+    await wait(t, 2);
+    await shot(t, '15_boutiques');
   });
 }

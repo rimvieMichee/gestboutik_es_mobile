@@ -21,7 +21,7 @@ class GbAddButton extends StatelessWidget {
   Widget build(BuildContext context) {
     final primary = AppTheme.theme.colorScheme.primary;
     return Padding(
-      padding: EdgeInsets.only(bottom: aboveNavBar ? 90.h : 0),
+      padding: EdgeInsets.only(bottom: aboveNavBar ? 6.h : 0),
       child: SizedBox(
         width: 62.w,
         height: 62.w,

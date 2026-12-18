@@ -84,7 +84,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
                 if (controller.isManager && LocalStorage.isMultiShop)
                   _sliver(_buildAllShopsCard(), top: 12),
                 _buildQuickActions(),
-                SliverToBoxAdapter(child: SizedBox(height: 120.h)),
+                SliverToBoxAdapter(child: SizedBox(height: 24.h)),
               ],
             ),
           );

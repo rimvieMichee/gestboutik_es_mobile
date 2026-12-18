@@ -84,6 +84,48 @@ class _SaleDetailScreenState extends State<SaleDetailScreen> {
       body: ListView(
         padding: EdgeInsets.all(16.w),
         children: [
+          Container(
+            width: double.infinity,
+            clipBehavior: Clip.antiAlias,
+            padding: EdgeInsets.fromLTRB(20.w, 18.h, 20.w, 18.h),
+            margin: EdgeInsets.only(bottom: 14.h),
+            decoration: BoxDecoration(
+              gradient: sale.clientNom != null && sale.creditRegleAt == null
+                  ? const LinearGradient(
+                      begin: Alignment.topLeft,
+                      end: Alignment.bottomRight,
+                      colors: [Color(0xffF59E0B), Color(0xffB45309)])
+                  : GbColors.brandGradient,
+              borderRadius: BorderRadius.circular(24.r),
+              boxShadow: [
+                BoxShadow(
+                  color: Colors.black.withOpacity(0.14),
+                  blurRadius: 20,
+                  offset: const Offset(0, 10),
+                ),
+              ],
+            ),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text('total'.tr(),
+                    style: TextStyle(
+                        fontSize: 13.sp, color: Colors.white.withOpacity(0.8))),
+                SizedBox(height: 4.h),
+                Text(formatFcfa(sale.montantTotal),
+                    style: TextStyle(
+                        fontSize: 30.sp,
+                        fontWeight: FontWeight.w800,
+                        color: Colors.white)),
+                SizedBox(height: 4.h),
+                Text(
+                  dateFormat.format(DateTime.parse(sale.date).toLocal()),
+                  style: TextStyle(
+                      fontSize: 12.5.sp, color: Colors.white.withOpacity(0.8)),
+                ),
+              ],
+            ),
+          ),
           TweenAnimationBuilder<double>(
             tween: Tween(begin: 0, end: 1),
             duration: const Duration(milliseconds: 350),

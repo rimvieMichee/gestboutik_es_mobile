@@ -83,7 +83,7 @@ class _NewSaleScreenState extends State<NewSaleScreen> {
                         6.h,
                         16.w,
                         // Laisse la place à la barre de panier et à la barre du bas.
-                        controller.totalItems == 0 ? 120.h : 200.h,
+                        controller.totalItems == 0 ? 24.h : 100.h,
                       ),
                       gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
                         crossAxisCount: 2,
@@ -116,7 +116,7 @@ class _NewSaleScreenState extends State<NewSaleScreen> {
           Positioned(
             left: 16.w,
             right: 16.w,
-            bottom: 98.h,
+            bottom: 12.h,
             child: Obx(
               () => _CartBar(
                 visible: controller.totalItems > 0,

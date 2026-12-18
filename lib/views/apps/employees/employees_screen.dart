@@ -63,7 +63,7 @@ class EmployeesScreen extends StatelessWidget {
               return RefreshIndicator(
                 onRefresh: controller.loadEmployees,
                 child: ListView.separated(
-                  padding: EdgeInsets.fromLTRB(16.w, 8.h, 16.w, 170.h),
+                  padding: EdgeInsets.fromLTRB(16.w, 8.h, 16.w, 96.h),
                   itemCount: controller.employees.length,
                   separatorBuilder: (_, __) => SizedBox(height: 10.h),
                   itemBuilder: (context, index) {
@@ -474,7 +474,6 @@ class _EmployeeTile extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final primary = AppTheme.theme.colorScheme.primary;
     final statusColor = employee.isActive ? Colors.green : Colors.red;
     return Container(
       decoration: BoxDecoration(
@@ -497,14 +496,14 @@ class _EmployeeTile extends StatelessWidget {
                   width: 44.w,
                   height: 44.w,
                   alignment: Alignment.center,
-                  decoration: BoxDecoration(
-                      color: primary.withOpacity(0.12), shape: BoxShape.circle),
+                  decoration: const BoxDecoration(
+                      gradient: GbColors.brandGradient, shape: BoxShape.circle),
                   child: Text(
                     employee.nomComplet.characters.first.toUpperCase(),
                     style: TextStyle(
                         fontSize: 18.sp,
-                        fontWeight: FontWeight.bold,
-                        color: primary),
+                        fontWeight: FontWeight.w800,
+                        color: Colors.white),
                   ),
                 ),
                 SizedBox(width: 12.w),

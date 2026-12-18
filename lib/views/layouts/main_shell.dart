@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
+import 'package:foodly/widgets/gesboutik/gb_colors.dart';
 import 'package:foodly/controller/layouts/main_shell_controller.dart';
 import 'package:foodly/helpers/storage/local_storage.dart';
 import 'package:foodly/views/apps/dashboard/dashboard_screen.dart';
@@ -41,15 +42,20 @@ class MainShell extends StatelessWidget {
     return ExitGuard(
         child: Obx(
       () => Scaffold(
-        extendBody: true,
         body: IndexedStack(
           index: controller.currentIndex.value.clamp(0, tabs.length - 1),
           children: tabs,
         ),
-        bottomNavigationBar: AppBottomNavBar(
-          isManager: _isManager,
-          currentIndex: controller.currentIndex.value,
-          onTabChange: controller.changeTab,
+        // Barre opaque : le contenu s'arrête au-dessus d'elle au lieu de
+        // passer derrière. Le bouton central surélevé occupe la bande du haut.
+        bottomNavigationBar: Container(
+          color: context.gb.background,
+          padding: EdgeInsets.only(top: _isManager ? 34 : 8),
+          child: AppBottomNavBar(
+            isManager: _isManager,
+            currentIndex: controller.currentIndex.value,
+            onTabChange: controller.changeTab,
+          ),
         ),
       ),
     ));

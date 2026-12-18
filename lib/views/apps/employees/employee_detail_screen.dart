@@ -98,12 +98,14 @@ class EmployeeDetailScreen extends StatelessWidget {
             width: 64.w,
             height: 64.w,
             alignment: Alignment.center,
-            decoration: BoxDecoration(
-                color: primary.withOpacity(0.12), shape: BoxShape.circle),
+            decoration: const BoxDecoration(
+                gradient: GbColors.brandGradient, shape: BoxShape.circle),
             child: Text(
               e.nomComplet.characters.first.toUpperCase(),
               style: TextStyle(
-                  fontSize: 26.sp, fontWeight: FontWeight.bold, color: primary),
+                  fontSize: 26.sp,
+                  fontWeight: FontWeight.w800,
+                  color: Colors.white),
             ),
           ),
           SizedBox(width: 16.w),
