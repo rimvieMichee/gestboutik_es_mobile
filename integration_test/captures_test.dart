@@ -47,11 +47,25 @@ void main() {
     await t.tap(find.text('Se connecter').first);
     await wait(t, 6);
     await shot(t, '01_accueil');
+    await t.drag(find.byType(CustomScrollView).first, const Offset(0, -520));
+    await wait(t, 1);
+    await shot(t, '01b_accueil_bas');
+    await t.drag(find.byType(CustomScrollView).first, const Offset(0, 900));
+    await wait(t, 1);
     final names = ['02_produits', '03_vente', '04_employes', '05_reglages'];
     for (var i = 0; i < names.length; i++) {
       Get.offAllNamed('/dashboard', arguments: {'tab': i + 1});
       await wait(t, 3);
       await shot(t, names[i]);
+      if (i == 1) {
+        // Vente en cours : trois produits dans le panier.
+        for (final k in [0, 1, 3]) {
+          final add = find.byIcon(LucideIcons.plus);
+          if (add.evaluate().length > k) await t.tap(add.at(k), warnIfMissed: false);
+          await wait(t, 0.6);
+        }
+        await shot(t, '03b_vente_panier');
+      }
     }
     // Mode sombre.
     Get.offAllNamed('/dashboard', arguments: {'tab': 4});
