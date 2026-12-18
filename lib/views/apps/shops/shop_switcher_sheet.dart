@@ -106,8 +106,6 @@ class _ShopSwitcherContentState extends State<ShopSwitcherContent> {
   // --------------------------------------------------------------- éléments
 
   Widget _totalCard(List<ShopModel> shops) {
-    final c = context.gb;
-    final primary = AppTheme.theme.colorScheme.primary;
     final open = shops.where((s) => s.isOpen);
     final ca = open.fold<double>(0, (a, s) => a + s.chiffreAffairesJour);
     final sales = open.fold<int>(0, (a, s) => a + s.ventesJour);
@@ -122,25 +120,41 @@ class _ShopSwitcherContentState extends State<ShopSwitcherContent> {
           margin: EdgeInsets.only(bottom: 14.h),
           padding: EdgeInsets.all(14.w),
           decoration: BoxDecoration(
-            color: primary.withOpacity(0.10),
-            borderRadius: BorderRadius.circular(16.r),
+            gradient: GbColors.brandGradient,
+            borderRadius: BorderRadius.circular(22.r),
+            boxShadow: [
+              BoxShadow(
+                color: GbColors.brandDeep.withOpacity(0.25),
+                blurRadius: 18,
+                offset: const Offset(0, 8),
+              ),
+            ],
           ),
           child: Row(
             children: [
-              Icon(LucideIcons.layers, size: 22.sp, color: primary),
+              Container(
+                padding: EdgeInsets.all(9.w),
+                decoration: BoxDecoration(
+                  color: Colors.white.withOpacity(0.18),
+                  borderRadius: BorderRadius.circular(12.r),
+                ),
+                child: Icon(LucideIcons.layers, size: 20.sp, color: Colors.white),
+              ),
               SizedBox(width: 12.w),
               Expanded(
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text('shops_total_today'.tr(),
-                        style: TextStyle(fontSize: 11.5.sp, color: c.subtext)),
+                        style: TextStyle(
+                            fontSize: 11.5.sp,
+                            color: Colors.white.withOpacity(0.8))),
                     SizedBox(height: 2.h),
                     Text(formatFcfa(ca),
                         style: TextStyle(
-                            fontSize: 18.sp,
+                            fontSize: 19.sp,
                             fontWeight: FontWeight.w800,
-                            color: primary)),
+                            color: Colors.white)),
                   ],
                 ),
               ),
@@ -148,17 +162,17 @@ class _ShopSwitcherContentState extends State<ShopSwitcherContent> {
                 crossAxisAlignment: CrossAxisAlignment.end,
                 children: [
                   Text(_salesLabel(sales),
-                      style: TextStyle(fontSize: 12.sp, color: c.text)),
+                      style: TextStyle(fontSize: 12.sp, color: Colors.white)),
                   if (credit > 0) ...[
                     SizedBox(height: 2.h),
                     Text('shop_credit_due'.trp({'amount': formatFcfa(credit)}),
                         style: TextStyle(
-                            fontSize: 11.5.sp, color: const Color(0xffD97706))),
+                            fontSize: 11.5.sp, color: const Color(0xffFDE68A))),
                   ],
                 ],
               ),
               SizedBox(width: 6.w),
-              Icon(Icons.keyboard_arrow_right, size: 22.sp, color: primary),
+              Icon(Icons.keyboard_arrow_right, size: 22.sp, color: Colors.white),
             ],
           ),
         ));
@@ -175,10 +189,10 @@ class _ShopSwitcherContentState extends State<ShopSwitcherContent> {
     return Opacity(
       opacity: enabled ? 1 : 0.55,
       child: Material(
-        color: shop.active ? primary.withOpacity(0.08) : c.fill,
-        borderRadius: BorderRadius.circular(16.r),
+        color: shop.active ? primary.withOpacity(c.isDark ? 0.16 : 0.07) : c.surface,
+        borderRadius: BorderRadius.circular(20.r),
         child: InkWell(
-          borderRadius: BorderRadius.circular(16.r),
+          borderRadius: BorderRadius.circular(20.r),
           onTap: !enabled
               ? null
               : shop.active
@@ -187,7 +201,7 @@ class _ShopSwitcherContentState extends State<ShopSwitcherContent> {
           child: Container(
             padding: EdgeInsets.all(14.w),
             decoration: BoxDecoration(
-              borderRadius: BorderRadius.circular(16.r),
+              borderRadius: BorderRadius.circular(20.r),
               border: Border.all(
                   color: shop.active ? primary : c.border,
                   width: shop.active ? 1.6 : 1),
@@ -199,12 +213,15 @@ class _ShopSwitcherContentState extends State<ShopSwitcherContent> {
                   height: 46.w,
                   alignment: Alignment.center,
                   decoration: BoxDecoration(
-                      color: primary.withOpacity(0.14), shape: BoxShape.circle),
+                      gradient: enabled
+                          ? GbColors.brandGradient
+                          : LinearGradient(colors: [c.skeleton, c.skeleton]),
+                      shape: BoxShape.circle),
                   child: Text(initial,
                       style: TextStyle(
                           fontSize: 19.sp,
-                          fontWeight: FontWeight.bold,
-                          color: primary)),
+                          fontWeight: FontWeight.w800,
+                          color: Colors.white)),
                 ),
                 SizedBox(width: 14.w),
                 Expanded(

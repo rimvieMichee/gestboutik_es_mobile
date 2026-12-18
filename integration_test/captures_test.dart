@@ -7,7 +7,11 @@ import 'package:flutter/rendering.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:get/get.dart';
 import 'package:integration_test/integration_test.dart';
+import 'package:lucide_icons/lucide_icons.dart';
 import 'package:foodly/main.dart' as app;
+import 'package:foodly/models/product_model.dart';
+import 'package:foodly/models/sale_model.dart';
+import 'package:foodly/views/apps/sales/sale_confirmation_screen.dart';
 
 void main() {
   final binding = IntegrationTestWidgetsFlutterBinding.ensureInitialized();
@@ -83,8 +87,28 @@ void main() {
     await shot(t, '14_detail_vente');
     Get.offAllNamed('/dashboard', arguments: {'tab': 0});
     await wait(t, 3);
-    await t.tap(find.byIcon(Icons.unfold_more).first, warnIfMissed: false);
-    await wait(t, 2);
+    await t.tap(find.byIcon(LucideIcons.chevronsUpDown).first, warnIfMissed: false);
+    await wait(t, 3);
     await shot(t, '15_boutiques');
+    Get.offAllNamed('/dashboard', arguments: {'tab': 0});
+    await wait(t, 2);
+    final p1 = ProductModel(id: 'p', nom: 'Café soluble 200 g', prixVente: 2200, quantiteDisponible: 5, seuilAlerte: 1, statut: 'ACTIVE', boutiqueId: 'b');
+    final p2 = ProductModel(id: 'q', nom: 'Sucre en poudre 1 kg', prixVente: 900, quantiteDisponible: 5, seuilAlerte: 1, statut: 'ACTIVE', boutiqueId: 'b');
+    for (final credit in [false, true]) {
+      Get.to(() => SaleConfirmationScreen(
+            sale: SaleModel(
+              id: 's', numeroVente: 'VENTE-000015', date: DateTime.now().toIso8601String(), montantTotal: 4900, statut: 'COMPLETED',
+              isCredit: credit, clientNom: credit ? 'Awa Zongo' : null,
+              items: [
+                SaleItemModel(id: '1', quantite: 1, prixUnitaire: 2200, sousTotal: 2200, product: p1),
+                SaleItemModel(id: '2', quantite: 3, prixUnitaire: 900, sousTotal: 2700, product: p2),
+              ],
+            ),
+          ));
+      await wait(t, 3);
+      await shot(t, credit ? '16_confirmation_credit' : '16_confirmation');
+      Get.back();
+      await wait(t, 1);
+    }
   });
 }
