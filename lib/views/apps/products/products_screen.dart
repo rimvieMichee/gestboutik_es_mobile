@@ -275,11 +275,16 @@ class _ProductCard extends StatelessWidget {
   Widget _image(Color primary) {
     final placeholder = GbProductVisual(name: product.nom);
     if (product.image == null || product.image!.isEmpty) return placeholder;
-    return CachedNetworkImage(
-      imageUrl: product.image!,
-      fit: BoxFit.cover,
-      placeholder: (_, __) => placeholder,
-      errorWidget: (_, __, ___) => placeholder,
+    // Photo de produit (bouteille, canette…) : entière, sur fond clair.
+    return Container(
+      color: Colors.white,
+      padding: EdgeInsets.all(10.w),
+      child: CachedNetworkImage(
+        imageUrl: product.image!,
+        fit: BoxFit.contain,
+        placeholder: (_, __) => placeholder,
+        errorWidget: (_, __, ___) => placeholder,
+      ),
     );
   }
 

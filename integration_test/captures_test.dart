@@ -53,6 +53,21 @@ void main() {
       await wait(t, 3);
       await shot(t, names[i]);
     }
+    // Mode sombre.
+    Get.offAllNamed('/dashboard', arguments: {'tab': 4});
+    await wait(t, 2);
+    await t.tap(find.byWidgetPredicate((w) => w is CupertinoSwitch || w is Switch).first);
+    await wait(t, 2);
+    await shot(t, '08_reglages_sombre');
+    for (final e in {0: '09_accueil_sombre', 1: '10_produits_sombre'}.entries) {
+      Get.offAllNamed('/dashboard', arguments: {'tab': e.key});
+      await wait(t, 3);
+      await shot(t, e.value);
+    }
+    Get.offAllNamed('/dashboard', arguments: {'tab': 4});
+    await wait(t, 2);
+    await t.tap(find.byWidgetPredicate((w) => w is CupertinoSwitch || w is Switch).first);
+    await wait(t, 2);
     // Écrans secondaires.
     Get.offAllNamed('/dashboard', arguments: {'tab': 4});
     await wait(t, 2);
@@ -68,7 +83,7 @@ void main() {
     }
     Get.offAllNamed('/dashboard', arguments: {'tab': 1});
     await wait(t, 3);
-    await t.tap(find.text('Biscuits au beurre').first, warnIfMissed: false);
+    await t.tap(find.textContaining('Mangoustan').first, warnIfMissed: false);
     await wait(t, 3);
     await shot(t, '12_formulaire_produit');
     Get.back();
