@@ -4,8 +4,8 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:intl/date_symbol_data_local.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:foodly/helpers/storage/local_storage.dart';
-import 'package:foodly/widgets/gesboutik/gb_sheets.dart';
+import 'package:selio/helpers/storage/local_storage.dart';
+import 'package:selio/widgets/gesboutik/gb_sheets.dart';
 
 Widget _host(Future<void> Function(BuildContext) body) => ScreenUtilInit(
       designSize: const Size(402, 874),

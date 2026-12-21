@@ -1,6 +1,6 @@
 import 'dart:ui';
 
-import 'package:foodly/helpers/localizations/translator.dart';
+import 'package:selio/helpers/localizations/translator.dart';
 
 extension StringUtil on String {
   Color get toColor {

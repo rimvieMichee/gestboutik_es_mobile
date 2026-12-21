@@ -1,9 +1,9 @@
 import 'package:dio/dio.dart';
 import 'package:pretty_dio_logger/pretty_dio_logger.dart';
-import 'package:foodly/helpers/logger/logger.dart';
-import 'package:foodly/helpers/storage/local_storage.dart';
+import 'package:selio/helpers/logger/logger.dart';
+import 'package:selio/helpers/storage/local_storage.dart';
 import 'package:flutter/foundation.dart';
-import 'package:foodly/helpers/services/realtime_service.dart';
+import 'package:selio/helpers/services/realtime_service.dart';
 
 dynamic CURR_STATION = null;
 dynamic CURR_BIKE, CURR_TRANSACTION;

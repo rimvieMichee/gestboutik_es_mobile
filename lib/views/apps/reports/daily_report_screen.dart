@@ -1,23 +1,23 @@
-import 'package:foodly/widgets/gesboutik/gb_sheets.dart';
-import 'package:foodly/helpers/extensions/string.dart';
+import 'package:selio/widgets/gesboutik/gb_sheets.dart';
+import 'package:selio/helpers/extensions/string.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart' hide Trans;
 import 'package:intl/intl.dart';
 import 'package:lucide_icons/lucide_icons.dart';
-import 'package:foodly/controller/apps/reports/daily_report_controller.dart';
-import 'package:foodly/helpers/storage/local_storage.dart';
-import 'package:foodly/helpers/theme/app_theme.dart';
-import 'package:foodly/helpers/utils/period.dart';
-import 'package:foodly/models/daily_report_model.dart';
-import 'package:foodly/views/apps/settings/widget/phone_sheet.dart';
-import 'package:foodly/widgets/gesboutik/gb_app_bar.dart';
-import 'package:foodly/widgets/gesboutik/gb_colors.dart';
-import 'package:foodly/widgets/gesboutik/gb_empty_state.dart';
-import 'package:foodly/widgets/gesboutik/gb_format.dart';
-import 'package:foodly/views/ui/shimmer/shimmer_widget.dart';
-import 'package:foodly/widgets/gesboutik/gb_skeleton.dart';
-import 'package:foodly/widgets/gesboutik/gb_staggered_item.dart';
+import 'package:selio/controller/apps/reports/daily_report_controller.dart';
+import 'package:selio/helpers/storage/local_storage.dart';
+import 'package:selio/helpers/theme/app_theme.dart';
+import 'package:selio/helpers/utils/period.dart';
+import 'package:selio/models/daily_report_model.dart';
+import 'package:selio/views/apps/settings/widget/phone_sheet.dart';
+import 'package:selio/widgets/gesboutik/gb_app_bar.dart';
+import 'package:selio/widgets/gesboutik/gb_colors.dart';
+import 'package:selio/widgets/gesboutik/gb_empty_state.dart';
+import 'package:selio/widgets/gesboutik/gb_format.dart';
+import 'package:selio/views/ui/shimmer/shimmer_widget.dart';
+import 'package:selio/widgets/gesboutik/gb_skeleton.dart';
+import 'package:selio/widgets/gesboutik/gb_staggered_item.dart';
 
 class DailyReportScreen extends StatelessWidget {
   const DailyReportScreen({super.key});

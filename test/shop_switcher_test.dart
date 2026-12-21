@@ -2,11 +2,11 @@ import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:foodly/helpers/storage/local_storage.dart';
-import 'package:foodly/models/shop_model.dart';
-import 'package:foodly/models/user_model.dart';
-import 'package:foodly/views/apps/shops/shop_switcher_sheet.dart';
-import 'package:foodly/widgets/gesboutik/gb_format.dart';
+import 'package:selio/helpers/storage/local_storage.dart';
+import 'package:selio/models/shop_model.dart';
+import 'package:selio/models/user_model.dart';
+import 'package:selio/views/apps/shops/shop_switcher_sheet.dart';
+import 'package:selio/widgets/gesboutik/gb_format.dart';
 
 const _a = ShopModel(
     id: 'a',

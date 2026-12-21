@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:foodly/helpers/localizations/language.dart';
-import 'package:foodly/helpers/services/auth_services.dart';
-import 'package:foodly/helpers/theme/theme_customizer.dart';
+import 'package:selio/helpers/localizations/language.dart';
+import 'package:selio/helpers/services/auth_services.dart';
+import 'package:selio/helpers/theme/theme_customizer.dart';
 
 class LocalStorage {
   static const String _loggedInUserKey = "user";

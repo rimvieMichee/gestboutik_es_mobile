@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:foodly/helpers/theme/app_theme.dart';
-import 'package:foodly/helpers/utils/my_shadow.dart';
-import 'package:foodly/helpers/my_widgets/my_spacing.dart';
+import 'package:selio/helpers/theme/app_theme.dart';
+import 'package:selio/helpers/utils/my_shadow.dart';
+import 'package:selio/helpers/my_widgets/my_spacing.dart';
 
 class MyCard extends StatelessWidget {
   final Widget child;

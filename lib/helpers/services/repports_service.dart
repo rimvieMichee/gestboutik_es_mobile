@@ -1,6 +1,6 @@
 import 'dart:io';
 import 'package:dio/dio.dart';
-import 'package:foodly/helpers/constant/app_constant.dart';
+import 'package:selio/helpers/constant/app_constant.dart';
 
 class ReportProblemService {
   final Dio _dio = Dio(

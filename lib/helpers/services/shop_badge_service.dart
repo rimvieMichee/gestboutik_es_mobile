@@ -1,9 +1,9 @@
 import 'dart:async';
 import 'dart:convert';
 import 'package:flutter/foundation.dart';
-import 'package:foodly/helpers/services/shop_service.dart';
-import 'package:foodly/helpers/storage/local_storage.dart';
-import 'package:foodly/models/shop_model.dart';
+import 'package:selio/helpers/services/shop_service.dart';
+import 'package:selio/helpers/storage/local_storage.dart';
+import 'package:selio/models/shop_model.dart';
 
 /// Pastille « nouvelles ventes » des autres boutiques d'un gestionnaire.
 ///

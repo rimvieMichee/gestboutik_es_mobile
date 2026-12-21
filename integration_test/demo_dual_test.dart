@@ -10,8 +10,8 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:get/get.dart';
 import 'package:integration_test/integration_test.dart';
 import 'package:lucide_icons/lucide_icons.dart';
-import 'package:foodly/main.dart' as app;
-import 'package:foodly/widgets/bottom_bar/bottom_nav_bar.dart';
+import 'package:selio/main.dart' as app;
+import 'package:selio/widgets/bottom_bar/bottom_nav_bar.dart';
 
 const _syncDir = '/Users/sahelys/AndroidStudioProjects/solidar/gesboutik/brag-output/work/sync';
 const _employeeUdid = '2D1E7647-832B-4C64-A12F-1068840B1A76';

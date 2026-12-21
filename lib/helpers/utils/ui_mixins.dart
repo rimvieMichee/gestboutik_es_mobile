@@ -1,7 +1,7 @@
-import 'package:foodly/helpers/theme/admin_theme.dart';
-import 'package:foodly/helpers/theme/app_theme.dart';
-import 'package:foodly/helpers/my_widgets/my_dashed_divider.dart';
-import 'package:foodly/helpers/my_widgets/my_navigation_mixin.dart';
+import 'package:selio/helpers/theme/admin_theme.dart';
+import 'package:selio/helpers/theme/app_theme.dart';
+import 'package:selio/helpers/my_widgets/my_dashed_divider.dart';
+import 'package:selio/helpers/my_widgets/my_navigation_mixin.dart';
 import 'package:flutter/material.dart';
 
 mixin UIMixin {

@@ -2,7 +2,7 @@ import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:fluttertoast/fluttertoast.dart';
 import 'package:http/http.dart' as http;
-import 'package:foodly/helpers/constant/app_constant.dart';
+import 'package:selio/helpers/constant/app_constant.dart';
 import '../../models/client_model.dart';
 import '../storage/local_storage.dart';
 
@@ -10,7 +10,7 @@ class ClientService {
   Future<ClientModel> getClientById(String clientId) async {
     //final url = Uri.parse('${AppConstant.baseURl}/collecte/scan?id=$clientId');
 
-    // ====================== foodlyvie version améliorer à retenir =====================
+    // ====================== Version améliorée à retenir =====================
     final url = Uri.parse('${AppConstant.baseURl}/collecte/scan')
         .replace(queryParameters: {'id': clientId});
 

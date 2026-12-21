@@ -1,10 +1,10 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
-import 'package:foodly/helpers/my_widgets/my_page_dragger.dart';
-import 'package:foodly/helpers/my_widgets/my_page_indicator.dart';
-import 'package:foodly/helpers/my_widgets/my_page_reveal.dart';
-import 'package:foodly/helpers/my_widgets/my_pages.dart';
+import 'package:selio/helpers/my_widgets/my_page_dragger.dart';
+import 'package:selio/helpers/my_widgets/my_page_indicator.dart';
+import 'package:selio/helpers/my_widgets/my_page_reveal.dart';
+import 'package:selio/helpers/my_widgets/my_pages.dart';
 
 class MyOnBoarding extends StatefulWidget {
   final List<PageViewModel> pages;

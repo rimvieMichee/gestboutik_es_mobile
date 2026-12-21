@@ -8,7 +8,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:get/get.dart';
 import 'package:integration_test/integration_test.dart';
 import 'package:lucide_icons/lucide_icons.dart';
-import 'package:foodly/main.dart' as app;
+import 'package:selio/main.dart' as app;
 
 int _now() => DateTime.now().millisecondsSinceEpoch;
 void _log(String s) => debugPrint(s);

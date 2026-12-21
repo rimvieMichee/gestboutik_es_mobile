@@ -1,5 +1,5 @@
-import 'package:foodly/helpers/remote/api_service.dart';
-import 'package:foodly/models/shop_model.dart';
+import 'package:selio/helpers/remote/api_service.dart';
+import 'package:selio/models/shop_model.dart';
 
 class ShopService {
   /// Les boutiques du gestionnaire, avec leurs chiffres du jour.

@@ -1,7 +1,7 @@
 class LocaleKeys {
   static const code = "code";
   static const group_members = "group_members";
-  static const foodly = "foodly";
+  static const selio = "selio";
   static const MyPools = "My Pools";
   static const ViewAll = "View all";
   static const we_sent_email_to = "we_sent_email_to";

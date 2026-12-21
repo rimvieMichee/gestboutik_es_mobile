@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:foodly/helpers/extensions/string.dart';
-import 'package:foodly/widgets/gesboutik/gb_colors.dart';
+import 'package:selio/helpers/extensions/string.dart';
+import 'package:selio/widgets/gesboutik/gb_colors.dart';
 
 /// Confirmation de déconnexion (feuille modale). Renvoie `true` si confirmé.
 class LogoutDeleteBottomSheet extends StatelessWidget {

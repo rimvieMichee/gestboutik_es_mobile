@@ -1,5 +1,5 @@
-import 'package:foodly/helpers/extensions/string.dart';
-import 'package:foodly/helpers/theme/admin_theme.dart';
+import 'package:selio/helpers/extensions/string.dart';
+import 'package:selio/helpers/theme/admin_theme.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import '../../../../helpers/my_widgets/my_text.dart';

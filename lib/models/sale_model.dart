@@ -1,4 +1,4 @@
-import 'package:foodly/models/product_model.dart';
+import 'package:selio/models/product_model.dart';
 
 class SaleItemModel {
   final String id;

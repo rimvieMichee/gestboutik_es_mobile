@@ -1,4 +1,4 @@
-import 'package:foodly/helpers/my_widgets/my_route.dart';
+import 'package:selio/helpers/my_widgets/my_route.dart';
 
 class MyRoutes {
   static List<MyRoute> _routes = [];

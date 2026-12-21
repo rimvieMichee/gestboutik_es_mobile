@@ -3,8 +3,8 @@ import 'dart:convert';
 import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:foodly/helpers/services/realtime_service.dart';
-import 'package:foodly/helpers/storage/local_storage.dart';
+import 'package:selio/helpers/services/realtime_service.dart';
+import 'package:selio/helpers/storage/local_storage.dart';
 
 /// Test d'intégration du flux temps réel contre un backend de TEST.
 ///

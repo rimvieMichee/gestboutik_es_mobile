@@ -1,19 +1,19 @@
 import 'dart:io';
-import 'package:foodly/controller/apps/profile/profile_controller.dart';
-import 'package:foodly/helpers/constant/app_constant.dart';
-import 'package:foodly/helpers/extensions/string.dart';
-import 'package:foodly/helpers/theme/admin_theme.dart';
-import 'package:foodly/helpers/utils/ui_mixins.dart';
-import 'package:foodly/helpers/utils/utils.dart';
-import 'package:foodly/helpers/my_widgets/my_container.dart';
-import 'package:foodly/helpers/my_widgets/my_responsive.dart';
-import 'package:foodly/helpers/my_widgets/my_spacing.dart';
-import 'package:foodly/helpers/my_widgets/my_text.dart';
-import 'package:foodly/helpers/my_widgets/my_text_style.dart';
-import 'package:foodly/helpers/constant/images.dart';
-import 'package:foodly/views/apps/profile/select_avatar.dart';
-import 'package:foodly/widgets/custom_textfield.dart';
-import 'package:foodly/widgets/image_show.dart';
+import 'package:selio/controller/apps/profile/profile_controller.dart';
+import 'package:selio/helpers/constant/app_constant.dart';
+import 'package:selio/helpers/extensions/string.dart';
+import 'package:selio/helpers/theme/admin_theme.dart';
+import 'package:selio/helpers/utils/ui_mixins.dart';
+import 'package:selio/helpers/utils/utils.dart';
+import 'package:selio/helpers/my_widgets/my_container.dart';
+import 'package:selio/helpers/my_widgets/my_responsive.dart';
+import 'package:selio/helpers/my_widgets/my_spacing.dart';
+import 'package:selio/helpers/my_widgets/my_text.dart';
+import 'package:selio/helpers/my_widgets/my_text_style.dart';
+import 'package:selio/helpers/constant/images.dart';
+import 'package:selio/views/apps/profile/select_avatar.dart';
+import 'package:selio/widgets/custom_textfield.dart';
+import 'package:selio/widgets/image_show.dart';
 import 'package:file_picker/file_picker.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
@@ -126,12 +126,12 @@ class ProfileDetailsState extends State<ProfileDetails>
                                                       width: 74.w,
                                                     )
                                                   : (controller
-                                                          .selectedAvatafoodlyagePath
+                                                          .selectedAvatarImagePath
                                                           .value
                                                           .isNotEmpty)
                                                       ? Image.asset(
                                                           controller
-                                                              .selectedAvatafoodlyagePath
+                                                              .selectedAvatarImagePath
                                                               .value,
                                                           height: 74,
                                                           width: 74.w,
@@ -1173,7 +1173,7 @@ class ProfileDetailsState extends State<ProfileDetails>
                                                         .profileFiles.first
                                                     : null,
                                                 avatarPreference: controller
-                                                    .selectedAvatafoodlyagePath
+                                                    .selectedAvatarImagePath
                                                     .value,
                                                 countryId: controller
                                                     .selectedCountry.value,

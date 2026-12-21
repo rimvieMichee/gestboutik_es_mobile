@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:get/get_state_manager/get_state_manager.dart';
 import 'package:get/instance_manager.dart';
-import 'package:foodly/controller/error_pages/maintenance_controller.dart';
-import 'package:foodly/helpers/utils/ui_mixins.dart';
-import 'package:foodly/helpers/my_widgets/my_text.dart';
+import 'package:selio/controller/error_pages/maintenance_controller.dart';
+import 'package:selio/helpers/utils/ui_mixins.dart';
+import 'package:selio/helpers/my_widgets/my_text.dart';
 
 class MaintenancePage extends StatefulWidget {
   const MaintenancePage({Key? key}) : super(key: key);

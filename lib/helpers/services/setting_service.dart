@@ -1,6 +1,6 @@
 import 'package:dio/dio.dart';
-import 'package:foodly/helpers/remote/api_service.dart';
-import 'package:foodly/helpers/storage/local_storage.dart';
+import 'package:selio/helpers/remote/api_service.dart';
+import 'package:selio/helpers/storage/local_storage.dart';
 
 class SettingService {
   /// Révoque le refresh token courant côté serveur. Best-effort : la

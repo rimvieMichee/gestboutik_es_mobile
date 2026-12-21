@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:foodly/controller/my_controller.dart';
-import 'package:foodly/helpers/theme/theme_customizer.dart';
+import 'package:selio/controller/my_controller.dart';
+import 'package:selio/helpers/theme/theme_customizer.dart';
 
 class LayoutController extends MyController {
   ThemeCustomizer themeCustomizer = ThemeCustomizer();

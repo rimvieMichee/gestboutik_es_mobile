@@ -5,12 +5,12 @@
 import 'dart:io';
 import 'dart:math';
 
-import 'package:foodly/helpers/logger/logger.dart';
-import 'package:foodly/helpers/storage/local_storage.dart';
-import 'package:foodly/helpers/my_widgets/my.dart';
-import 'package:foodly/helpers/my_widgets/my_breadcrumb_item.dart';
-import 'package:foodly/helpers/my_widgets/my_constant.dart';
-import 'package:foodly/helpers/my_widgets/my_text_style.dart';
+import 'package:selio/helpers/logger/logger.dart';
+import 'package:selio/helpers/storage/local_storage.dart';
+import 'package:selio/helpers/my_widgets/my.dart';
+import 'package:selio/helpers/my_widgets/my_breadcrumb_item.dart';
+import 'package:selio/helpers/my_widgets/my_constant.dart';
+import 'package:selio/helpers/my_widgets/my_text_style.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 
@@ -265,7 +265,7 @@ class AppStyle {
       cardRadius: AppStyle.cardRadius.medium,
       buttonRadius: AppStyle.buttonRadius.medium,
       defaultBreadCrumbItem:
-          MyBreadcrumbItem(name: 'foodly', route: '/dashboard'),
+          MyBreadcrumbItem(name: 'SELIO', route: '/dashboard'),
     ));
     bool isMobile = true;
     try {

@@ -1,11 +1,11 @@
 import 'dart:developer';
 
 import 'package:dio/dio.dart';
-import 'package:foodly/helpers/constant/app_constant.dart';
-import 'package:foodly/helpers/logger/logger.dart';
-import 'package:foodly/helpers/remote/api_service.dart';
-import 'package:foodly/helpers/services/error_handling.dart';
-import 'package:foodly/helpers/storage/local_storage.dart';
+import 'package:selio/helpers/constant/app_constant.dart';
+import 'package:selio/helpers/logger/logger.dart';
+import 'package:selio/helpers/remote/api_service.dart';
+import 'package:selio/helpers/services/error_handling.dart';
+import 'package:selio/helpers/storage/local_storage.dart';
 
 class ProfileService {
   /// ************************* Update Profile Data *************************///

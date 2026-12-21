@@ -1,9 +1,9 @@
-import 'package:foodly/helpers/extensions/string.dart';
+import 'package:selio/helpers/extensions/string.dart';
 import 'package:dio/dio.dart';
-import 'package:foodly/helpers/services/auth_services.dart';
-import 'package:foodly/helpers/services/realtime_service.dart';
-import 'package:foodly/helpers/storage/local_storage.dart';
-import 'package:foodly/helpers/utils/app_snackbar.dart';
+import 'package:selio/helpers/services/auth_services.dart';
+import 'package:selio/helpers/services/realtime_service.dart';
+import 'package:selio/helpers/storage/local_storage.dart';
+import 'package:selio/helpers/utils/app_snackbar.dart';
 import 'package:get/get.dart' hide Response, Trans;
 
 /// Extrait le message d'erreur renvoyé par le backend NestJS, qu'il soit une

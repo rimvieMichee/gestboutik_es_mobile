@@ -1,22 +1,22 @@
-import 'package:foodly/helpers/storage/local_storage.dart';
-import 'package:foodly/widgets/gesboutik/gb_sheets.dart';
-import 'package:foodly/helpers/extensions/string.dart';
+import 'package:selio/helpers/storage/local_storage.dart';
+import 'package:selio/widgets/gesboutik/gb_sheets.dart';
+import 'package:selio/helpers/extensions/string.dart';
 import 'package:flutter/material.dart';
-import 'package:foodly/widgets/gesboutik/gb_colors.dart';
+import 'package:selio/widgets/gesboutik/gb_colors.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart' hide Trans;
 import 'package:lucide_icons/lucide_icons.dart';
-import 'package:foodly/controller/apps/employees/employees_controller.dart';
-import 'package:foodly/helpers/theme/app_theme.dart';
-import 'package:foodly/helpers/utils/app_snackbar.dart';
-import 'package:foodly/models/employee_model.dart';
-import 'package:foodly/widgets/gesboutik/gb_add_button.dart';
-import 'package:foodly/widgets/gesboutik/gb_app_bar.dart';
-import 'package:foodly/widgets/gesboutik/gb_dispose.dart';
-import 'package:foodly/widgets/gesboutik/gb_empty_state.dart';
-import 'package:foodly/widgets/gesboutik/gb_search_field.dart';
-import 'package:foodly/widgets/gesboutik/gb_skeleton.dart';
-import 'package:foodly/widgets/gesboutik/gb_staggered_item.dart';
+import 'package:selio/controller/apps/employees/employees_controller.dart';
+import 'package:selio/helpers/theme/app_theme.dart';
+import 'package:selio/helpers/utils/app_snackbar.dart';
+import 'package:selio/models/employee_model.dart';
+import 'package:selio/widgets/gesboutik/gb_add_button.dart';
+import 'package:selio/widgets/gesboutik/gb_app_bar.dart';
+import 'package:selio/widgets/gesboutik/gb_dispose.dart';
+import 'package:selio/widgets/gesboutik/gb_empty_state.dart';
+import 'package:selio/widgets/gesboutik/gb_search_field.dart';
+import 'package:selio/widgets/gesboutik/gb_skeleton.dart';
+import 'package:selio/widgets/gesboutik/gb_staggered_item.dart';
 
 class EmployeesScreen extends StatelessWidget {
   const EmployeesScreen({super.key});

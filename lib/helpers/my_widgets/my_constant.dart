@@ -1,4 +1,4 @@
-import 'package:foodly/helpers/my_widgets/my_breadcrumb_item.dart';
+import 'package:selio/helpers/my_widgets/my_breadcrumb_item.dart';
 
 class MyConstantData {
   final double containerRadius;

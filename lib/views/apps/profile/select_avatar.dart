@@ -1,13 +1,13 @@
-import 'package:foodly/controller/apps/profile/profile_controller.dart';
-import 'package:foodly/helpers/localizations/locale.dart';
-import 'package:foodly/helpers/logger/logger.dart';
-import 'package:foodly/helpers/theme/admin_theme.dart';
-import 'package:foodly/helpers/my_widgets/my_button.dart';
-import 'package:foodly/helpers/my_widgets/my_container.dart';
-import 'package:foodly/helpers/my_widgets/my_spacing.dart';
-import 'package:foodly/helpers/my_widgets/my_text.dart';
-import 'package:foodly/helpers/constant/images.dart';
-import 'package:foodly/views/apps/profile/edit_profile.dart';
+import 'package:selio/controller/apps/profile/profile_controller.dart';
+import 'package:selio/helpers/localizations/locale.dart';
+import 'package:selio/helpers/logger/logger.dart';
+import 'package:selio/helpers/theme/admin_theme.dart';
+import 'package:selio/helpers/my_widgets/my_button.dart';
+import 'package:selio/helpers/my_widgets/my_container.dart';
+import 'package:selio/helpers/my_widgets/my_spacing.dart';
+import 'package:selio/helpers/my_widgets/my_text.dart';
+import 'package:selio/helpers/constant/images.dart';
+import 'package:selio/views/apps/profile/edit_profile.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
@@ -68,23 +68,23 @@ class SelectAvatar extends StatelessWidget {
                     childAspectRatio: 1),
                 itemBuilder: (context, index) => Obx(() => InkWell(
                     onTap: () {
-                      controller.selectedAvatafoodlyageIndex(index);
-                      controller.selectedAvatafoodlyageName(
+                      controller.selectedAvatarImageIndex(index);
+                      controller.selectedAvatarImageName(
                           Images.avatars[index].split("avatar/").last);
                       controller
-                          .selectedAvatafoodlyagePath(Images.avatars[index]);
+                          .selectedAvatarImagePath(Images.avatars[index]);
                       controller.update();
                       logI(
-                          "PATH===${controller.selectedAvatafoodlyagePath.value}");
+                          "PATH===${controller.selectedAvatarImagePath.value}");
                       logI("PATH===${Images.avatars[index]}");
                     },
                     child: MyContainer.bordered(
                         borderColor:
-                            controller.selectedAvatafoodlyagePath.value ==
+                            controller.selectedAvatarImagePath.value ==
                                     Images.avatars[index]
                                 ? AdminTheme.theme.contentTheme.black
                                 : Colors.transparent,
-                        bordered: controller.selectedAvatafoodlyagePath.value ==
+                        bordered: controller.selectedAvatarImagePath.value ==
                                 Images.avatars[index]
                             ? true
                             : false,

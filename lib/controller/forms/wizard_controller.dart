@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:foodly/controller/my_controller.dart';
-import 'package:foodly/helpers/extensions/date_time_extention.dart';
-import 'package:foodly/helpers/my_widgets/my_form_validator.dart';
-import 'package:foodly/helpers/my_widgets/my_validators.dart';
+import 'package:selio/controller/my_controller.dart';
+import 'package:selio/helpers/extensions/date_time_extention.dart';
+import 'package:selio/helpers/my_widgets/my_form_validator.dart';
+import 'package:selio/helpers/my_widgets/my_validators.dart';
 
 class WizardController extends MyController {
   // int selectedTab = 0;

@@ -1,4 +1,4 @@
-import 'package:foodly/helpers/storage/local_storage.dart';
+import 'package:selio/helpers/storage/local_storage.dart';
 import 'package:intl/intl.dart';
 
 enum PeriodKind { day, week, month, year, custom }

@@ -1,4 +1,4 @@
-import 'package:foodly/helpers/my_widgets/my_spacing.dart';
+import 'package:selio/helpers/my_widgets/my_spacing.dart';
 import 'package:flutter/material.dart';
 
 class RightSideBottomSheet extends StatefulWidget {

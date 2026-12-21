@@ -1,13 +1,13 @@
-import 'package:foodly/helpers/extensions/string.dart';
+import 'package:selio/helpers/extensions/string.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart' hide Trans;
 import 'package:lucide_icons/lucide_icons.dart';
-import 'package:foodly/controller/apps/sales/new_sale_controller.dart';
-import 'package:foodly/helpers/theme/app_theme.dart';
-import 'package:foodly/views/apps/sales/sale_confirmation_screen.dart';
-import 'package:foodly/widgets/gesboutik/gb_colors.dart';
-import 'package:foodly/widgets/gesboutik/gb_format.dart';
+import 'package:selio/controller/apps/sales/new_sale_controller.dart';
+import 'package:selio/helpers/theme/app_theme.dart';
+import 'package:selio/views/apps/sales/sale_confirmation_screen.dart';
+import 'package:selio/widgets/gesboutik/gb_colors.dart';
+import 'package:selio/widgets/gesboutik/gb_format.dart';
 
 class CartBottomSheet extends StatefulWidget {
   final NewSaleController controller;

@@ -5,14 +5,14 @@
 
 import 'dart:convert';
 
-import 'package:foodly/helpers/localizations/language.dart';
-import 'package:foodly/helpers/localizations/translator.dart';
-import 'package:foodly/helpers/logger/logger.dart';
-import 'package:foodly/helpers/services/json_decoder.dart';
-import 'package:foodly/helpers/services/navigation_service.dart';
-import 'package:foodly/helpers/storage/local_storage.dart';
-import 'package:foodly/helpers/theme/app_notifier.dart';
-import 'package:foodly/helpers/theme/app_style.dart';
+import 'package:selio/helpers/localizations/language.dart';
+import 'package:selio/helpers/localizations/translator.dart';
+import 'package:selio/helpers/logger/logger.dart';
+import 'package:selio/helpers/services/json_decoder.dart';
+import 'package:selio/helpers/services/navigation_service.dart';
+import 'package:selio/helpers/storage/local_storage.dart';
+import 'package:selio/helpers/theme/app_notifier.dart';
+import 'package:selio/helpers/theme/app_style.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 

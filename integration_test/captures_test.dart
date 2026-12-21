@@ -8,10 +8,10 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:get/get.dart';
 import 'package:integration_test/integration_test.dart';
 import 'package:lucide_icons/lucide_icons.dart';
-import 'package:foodly/main.dart' as app;
-import 'package:foodly/models/product_model.dart';
-import 'package:foodly/models/sale_model.dart';
-import 'package:foodly/views/apps/sales/sale_confirmation_screen.dart';
+import 'package:selio/main.dart' as app;
+import 'package:selio/models/product_model.dart';
+import 'package:selio/models/sale_model.dart';
+import 'package:selio/views/apps/sales/sale_confirmation_screen.dart';
 
 void main() {
   final binding = IntegrationTestWidgetsFlutterBinding.ensureInitialized();

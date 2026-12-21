@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:lucide_icons/lucide_icons.dart';
-import 'package:foodly/helpers/extensions/string.dart';
-import 'package:foodly/helpers/theme/app_theme.dart';
-import 'package:foodly/widgets/gesboutik/gb_colors.dart';
+import 'package:selio/helpers/extensions/string.dart';
+import 'package:selio/helpers/theme/app_theme.dart';
+import 'package:selio/widgets/gesboutik/gb_colors.dart';
 
 /// Barre de navigation flottante avec un indicateur qui glisse vers l'onglet
 /// actif (au lieu d'un simple changement de couleur brut à chaque tap).

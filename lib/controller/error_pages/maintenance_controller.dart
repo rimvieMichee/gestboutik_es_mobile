@@ -1,3 +1,3 @@
-import 'package:foodly/controller/my_controller.dart';
+import 'package:selio/controller/my_controller.dart';
 
 class MaintenanceController extends MyController {}

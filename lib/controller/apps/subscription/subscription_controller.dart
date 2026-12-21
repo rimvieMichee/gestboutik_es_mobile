@@ -1,5 +1,5 @@
 // import 'package:carousel_slider/carousel_controller.dart';
-import 'package:foodly/controller/my_controller.dart';
+import 'package:selio/controller/my_controller.dart';
 import 'package:get/get.dart';
 
 class SubscriptionController extends MyController {

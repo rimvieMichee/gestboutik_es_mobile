@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:foodly/widgets/gesboutik/gb_colors.dart';
+import 'package:selio/widgets/gesboutik/gb_colors.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 /// État vide générique (liste sans résultat, historique vide, etc.), avec

@@ -1,6 +1,6 @@
 {
-    "name": "foodly_app",
-    "short_name": "foodly_app",
+    "name": "selio_app",
+    "short_name": "selio_app",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#1FA45C",

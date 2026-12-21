@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:foodly/views/ui/shimmer/shimmer_widget.dart';
-import 'package:foodly/widgets/gesboutik/gb_colors.dart';
+import 'package:selio/views/ui/shimmer/shimmer_widget.dart';
+import 'package:selio/widgets/gesboutik/gb_colors.dart';
 
 /// Brique de squelette : un bloc (texte, icône, bouton, image) qui prend la
 /// couleur du shimmer qui l'enveloppe.

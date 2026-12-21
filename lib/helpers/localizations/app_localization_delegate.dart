@@ -1,7 +1,7 @@
-import 'package:foodly/helpers/localizations/language.dart';
-import 'package:foodly/helpers/logger/logger.dart';
-import 'package:foodly/helpers/storage/local_storage.dart';
-import 'package:foodly/helpers/theme/app_notifier.dart';
+import 'package:selio/helpers/localizations/language.dart';
+import 'package:selio/helpers/logger/logger.dart';
+import 'package:selio/helpers/storage/local_storage.dart';
+import 'package:selio/helpers/theme/app_notifier.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 

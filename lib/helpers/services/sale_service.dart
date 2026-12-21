@@ -1,9 +1,9 @@
 import 'dart:convert';
-import 'package:foodly/helpers/remote/api_service.dart';
-import 'package:foodly/helpers/utils/period.dart';
-import 'package:foodly/models/daily_report_model.dart';
-import 'package:foodly/models/paginated_result.dart';
-import 'package:foodly/models/sale_model.dart';
+import 'package:selio/helpers/remote/api_service.dart';
+import 'package:selio/helpers/utils/period.dart';
+import 'package:selio/models/daily_report_model.dart';
+import 'package:selio/models/paginated_result.dart';
+import 'package:selio/models/sale_model.dart';
 
 class SaleItemInput {
   final String productId;

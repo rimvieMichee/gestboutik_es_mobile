@@ -3,8 +3,8 @@ import 'dart:convert';
 import 'dart:io';
 import 'package:dio/dio.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:foodly/helpers/remote/api_service.dart';
-import 'package:foodly/helpers/storage/local_storage.dart';
+import 'package:selio/helpers/remote/api_service.dart';
+import 'package:selio/helpers/storage/local_storage.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// Faux backend : /ping exige le jeton « fresh », /auth/refresh en émet un.

@@ -2,8 +2,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:integration_test/integration_test.dart';
-import 'package:foodly/main.dart' as app;
-import 'package:foodly/widgets/bottom_bar/bottom_nav_bar.dart';
+import 'package:selio/main.dart' as app;
+import 'package:selio/widgets/bottom_bar/bottom_nav_bar.dart';
 
 void main() {
   final binding = IntegrationTestWidgetsFlutterBinding.ensureInitialized();

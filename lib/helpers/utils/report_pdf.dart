@@ -2,9 +2,9 @@ import 'dart:typed_data';
 import 'package:intl/intl.dart';
 import 'package:pdf/pdf.dart';
 import 'package:pdf/widgets.dart' as pw;
-import 'package:foodly/helpers/utils/period.dart';
-import 'package:foodly/models/daily_report_model.dart';
-import 'package:foodly/widgets/gesboutik/gb_format.dart';
+import 'package:selio/helpers/utils/period.dart';
+import 'package:selio/models/daily_report_model.dart';
+import 'package:selio/widgets/gesboutik/gb_format.dart';
 
 /// Construit le PDF « Rapport des ventes » : en-tête (boutique, gestionnaire,
 /// téléphone), totaux, puis la liste complète des produits vendus avec leur

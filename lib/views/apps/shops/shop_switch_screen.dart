@@ -3,13 +3,13 @@ import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart' hide Trans;
 import 'package:lucide_icons/lucide_icons.dart';
-import 'package:foodly/helpers/extensions/string.dart';
-import 'package:foodly/helpers/services/auth_services.dart';
-import 'package:foodly/helpers/services/error_handling.dart';
-import 'package:foodly/helpers/theme/app_theme.dart';
-import 'package:foodly/helpers/utils/app_snackbar.dart';
-import 'package:foodly/models/shop_model.dart';
-import 'package:foodly/widgets/gesboutik/gb_colors.dart';
+import 'package:selio/helpers/extensions/string.dart';
+import 'package:selio/helpers/services/auth_services.dart';
+import 'package:selio/helpers/services/error_handling.dart';
+import 'package:selio/helpers/theme/app_theme.dart';
+import 'package:selio/helpers/utils/app_snackbar.dart';
+import 'package:selio/models/shop_model.dart';
+import 'package:selio/widgets/gesboutik/gb_colors.dart';
 
 class ShopSwitchScreen extends StatefulWidget {
   final ShopModel shop;

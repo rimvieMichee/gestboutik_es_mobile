@@ -1,7 +1,7 @@
-import 'package:foodly/helpers/constant/images.dart';
-import 'package:foodly/helpers/my_widgets/my_button.dart';
-import 'package:foodly/helpers/my_widgets/my_spacing.dart';
-import 'package:foodly/helpers/theme/admin_theme.dart';
+import 'package:selio/helpers/constant/images.dart';
+import 'package:selio/helpers/my_widgets/my_button.dart';
+import 'package:selio/helpers/my_widgets/my_spacing.dart';
+import 'package:selio/helpers/theme/admin_theme.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get_core/src/get_main.dart';

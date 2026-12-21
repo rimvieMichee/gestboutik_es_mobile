@@ -1,4 +1,4 @@
-import 'package:foodly/helpers/my_widgets/my_base_exception.dart';
+import 'package:selio/helpers/my_widgets/my_base_exception.dart';
 
 class RouteException extends BaseException {
   final String message;

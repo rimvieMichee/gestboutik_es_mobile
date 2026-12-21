@@ -1,6 +1,6 @@
 import 'dart:async';
 import 'package:get/get.dart';
-import 'package:foodly/helpers/services/realtime_service.dart';
+import 'package:selio/helpers/services/realtime_service.dart';
 
 /// Permet à un contrôleur d'écouter les événements temps réel, avec
 /// regroupement (debounce) des rechargements et désabonnement automatique.

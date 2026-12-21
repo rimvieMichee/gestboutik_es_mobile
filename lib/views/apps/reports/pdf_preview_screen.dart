@@ -3,10 +3,10 @@ import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:lucide_icons/lucide_icons.dart';
 import 'package:printing/printing.dart';
-import 'package:foodly/helpers/extensions/string.dart';
-import 'package:foodly/helpers/theme/app_theme.dart';
-import 'package:foodly/widgets/gesboutik/gb_app_bar.dart';
-import 'package:foodly/widgets/gesboutik/gb_colors.dart';
+import 'package:selio/helpers/extensions/string.dart';
+import 'package:selio/helpers/theme/app_theme.dart';
+import 'package:selio/widgets/gesboutik/gb_app_bar.dart';
+import 'package:selio/widgets/gesboutik/gb_colors.dart';
 
 /// Aperçu du rapport PDF avant de l'envoyer (WhatsApp, e-mail, fichiers...)
 /// ou de l'imprimer. Les pages se feuillettent et se zooment.

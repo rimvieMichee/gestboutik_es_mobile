@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:foodly/helpers/theme/app_style.dart' as legacy;
+import 'package:selio/helpers/theme/app_style.dart' as legacy;
 
 /// Thème Material de GesBoutik, clair et sombre : même vert de marque, mêmes
 /// boutons, champs, puces, boîtes de dialogue et feuilles modales dans les deux

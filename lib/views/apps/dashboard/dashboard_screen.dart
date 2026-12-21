@@ -1,24 +1,24 @@
-import 'package:foodly/views/apps/shops/shop_switcher_sheet.dart';
-import 'package:foodly/widgets/gesboutik/gb_sheets.dart';
+import 'package:selio/views/apps/shops/shop_switcher_sheet.dart';
+import 'package:selio/widgets/gesboutik/gb_sheets.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart' hide Trans;
 import 'package:intl/intl.dart';
 import 'package:lucide_icons/lucide_icons.dart';
-import 'package:foodly/controller/apps/dashboard/dashboard_controller.dart';
-import 'package:foodly/controller/layouts/main_shell_controller.dart';
-import 'package:foodly/helpers/extensions/string.dart';
-import 'package:foodly/helpers/services/realtime_service.dart';
-import 'package:foodly/helpers/services/shop_badge_service.dart';
-import 'package:foodly/helpers/storage/local_storage.dart';
-import 'package:foodly/helpers/theme/app_theme.dart';
-import 'package:foodly/helpers/utils/period.dart';
-import 'package:foodly/models/sale_model.dart';
-import 'package:foodly/widgets/gesboutik/gb_app_bar.dart';
-import 'package:foodly/widgets/gesboutik/gb_colors.dart';
-import 'package:foodly/widgets/gesboutik/gb_format.dart';
-import 'package:foodly/widgets/gesboutik/gb_skeleton.dart';
-import 'package:foodly/widgets/gesboutik/gb_staggered_item.dart';
+import 'package:selio/controller/apps/dashboard/dashboard_controller.dart';
+import 'package:selio/controller/layouts/main_shell_controller.dart';
+import 'package:selio/helpers/extensions/string.dart';
+import 'package:selio/helpers/services/realtime_service.dart';
+import 'package:selio/helpers/services/shop_badge_service.dart';
+import 'package:selio/helpers/storage/local_storage.dart';
+import 'package:selio/helpers/theme/app_theme.dart';
+import 'package:selio/helpers/utils/period.dart';
+import 'package:selio/models/sale_model.dart';
+import 'package:selio/widgets/gesboutik/gb_app_bar.dart';
+import 'package:selio/widgets/gesboutik/gb_colors.dart';
+import 'package:selio/widgets/gesboutik/gb_format.dart';
+import 'package:selio/widgets/gesboutik/gb_skeleton.dart';
+import 'package:selio/widgets/gesboutik/gb_staggered_item.dart';
 
 class DashboardScreen extends StatefulWidget {
   const DashboardScreen({super.key});
@@ -166,7 +166,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
                   Icon(LucideIcons.store, size: 16.sp, color: primary),
                   SizedBox(width: 6.w),
                   ConstrainedBox(
-                    constraints: BoxConstraints(maxWidth: 110.w),
+                    constraints: BoxConstraints(maxWidth: 150.w),
                     child: Text(
                       LocalStorage.getBoutiqueName() ?? '',
                       maxLines: 1,

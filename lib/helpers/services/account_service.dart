@@ -1,4 +1,4 @@
-import 'package:foodly/helpers/remote/api_service.dart';
+import 'package:selio/helpers/remote/api_service.dart';
 
 /// Compte de l'utilisateur connecté (numéro de téléphone).
 class AccountService {

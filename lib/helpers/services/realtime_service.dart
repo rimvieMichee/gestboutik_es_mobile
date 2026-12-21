@@ -2,8 +2,8 @@ import 'dart:async';
 import 'package:flutter/foundation.dart';
 import 'package:get/get.dart';
 import 'package:socket_io_client/socket_io_client.dart' as io;
-import 'package:foodly/helpers/constant/app_constant.dart';
-import 'package:foodly/helpers/storage/local_storage.dart';
+import 'package:selio/helpers/constant/app_constant.dart';
+import 'package:selio/helpers/storage/local_storage.dart';
 
 /// Événement diffusé par le serveur en temps réel.
 class RealtimeEvent {

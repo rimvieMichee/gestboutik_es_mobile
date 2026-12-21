@@ -5,11 +5,11 @@ import 'package:flutter/services.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart' hide Trans;
 import 'package:lucide_icons/lucide_icons.dart';
-import 'package:foodly/helpers/extensions/string.dart';
-import 'package:foodly/helpers/storage/local_storage.dart';
-import 'package:foodly/helpers/theme/app_theme.dart';
-import 'package:foodly/widgets/gesboutik/exit_guard.dart';
-import 'package:foodly/widgets/gesboutik/gb_colors.dart';
+import 'package:selio/helpers/extensions/string.dart';
+import 'package:selio/helpers/storage/local_storage.dart';
+import 'package:selio/helpers/theme/app_theme.dart';
+import 'package:selio/widgets/gesboutik/exit_guard.dart';
+import 'package:selio/widgets/gesboutik/gb_colors.dart';
 
 /// Présentation de SELIO au premier lancement : quatre écrans animés qui
 /// montrent ce que l'application apporte au commerçant. Rejouable depuis les

@@ -1,14 +1,14 @@
-import 'package:foodly/helpers/extensions/string.dart';
+import 'package:selio/helpers/extensions/string.dart';
 import 'package:flutter/material.dart';
-import 'package:foodly/widgets/gesboutik/gb_colors.dart';
+import 'package:selio/widgets/gesboutik/gb_colors.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart' hide Trans;
 import 'package:lucide_icons/lucide_icons.dart';
-import 'package:foodly/helpers/theme/app_theme.dart';
-import 'package:foodly/models/sale_model.dart';
-import 'package:foodly/controller/apps/dashboard/dashboard_controller.dart';
-import 'package:foodly/controller/apps/sales/new_sale_controller.dart';
-import 'package:foodly/controller/layouts/main_shell_controller.dart';
+import 'package:selio/helpers/theme/app_theme.dart';
+import 'package:selio/models/sale_model.dart';
+import 'package:selio/controller/apps/dashboard/dashboard_controller.dart';
+import 'package:selio/controller/apps/sales/new_sale_controller.dart';
+import 'package:selio/controller/layouts/main_shell_controller.dart';
 
 class SaleConfirmationScreen extends StatefulWidget {
   final SaleModel sale;

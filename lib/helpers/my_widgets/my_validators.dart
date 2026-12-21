@@ -1,5 +1,5 @@
-import 'package:foodly/helpers/utils/my_string_utils.dart';
-import 'package:foodly/helpers/my_widgets/my_field_validator.dart';
+import 'package:selio/helpers/utils/my_string_utils.dart';
+import 'package:selio/helpers/my_widgets/my_field_validator.dart';
 
 class MyEmailValidator extends MyFieldValidatorRule<String> {
   @override

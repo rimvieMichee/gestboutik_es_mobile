@@ -5,7 +5,7 @@ plugins {
 }
 
 android {
-    namespace "com.example.foodly"
+    namespace "com.rim.selio"
     compileSdk 36
     ndkVersion flutter.ndkVersion
 
@@ -21,7 +21,7 @@ android {
     }
 
     defaultConfig {
-        applicationId "com.example.foodly"
+        applicationId "com.rim.selio"
         minSdk 26
         targetSdk 36
         versionCode flutter.versionCode

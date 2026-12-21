@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:foodly/widgets/gesboutik/gb_sheets.dart';
+import 'package:selio/widgets/gesboutik/gb_sheets.dart';
 
 /// Ancienne fenêtre générique du modèle de départ : elle ouvre désormais une
 /// bottom sheet (plus aucun dialogue dans l'appli).

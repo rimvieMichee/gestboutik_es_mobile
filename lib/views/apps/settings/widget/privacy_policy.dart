@@ -1,8 +1,8 @@
 import 'dart:io';
-import 'package:foodly/helpers/extensions/string.dart';
-import 'package:foodly/helpers/my_widgets/my_spacing.dart';
-import 'package:foodly/helpers/my_widgets/my_text.dart';
-import 'package:foodly/helpers/utils/ui_mixins.dart';
+import 'package:selio/helpers/extensions/string.dart';
+import 'package:selio/helpers/my_widgets/my_spacing.dart';
+import 'package:selio/helpers/my_widgets/my_text.dart';
+import 'package:selio/helpers/utils/ui_mixins.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get_core/src/get_main.dart';

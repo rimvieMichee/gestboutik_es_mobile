@@ -1,13 +1,13 @@
 import 'package:dio/dio.dart';
 import 'package:get/get.dart';
-import 'package:foodly/controller/my_controller.dart';
-import 'package:foodly/helpers/services/realtime_service.dart';
-import 'package:foodly/helpers/utils/realtime_listener.dart';
-import 'package:foodly/helpers/services/error_handling.dart';
-import 'package:foodly/helpers/services/sale_service.dart';
-import 'package:foodly/helpers/utils/period.dart';
-import 'package:foodly/models/paginated_result.dart';
-import 'package:foodly/models/sale_model.dart';
+import 'package:selio/controller/my_controller.dart';
+import 'package:selio/helpers/services/realtime_service.dart';
+import 'package:selio/helpers/utils/realtime_listener.dart';
+import 'package:selio/helpers/services/error_handling.dart';
+import 'package:selio/helpers/services/sale_service.dart';
+import 'package:selio/helpers/utils/period.dart';
+import 'package:selio/models/paginated_result.dart';
+import 'package:selio/models/sale_model.dart';
 
 /// Historique des ventes (employé : les siennes ; gestionnaire : toute la
 /// boutique), filtrable par crédit et par période, avec chargement progressif.

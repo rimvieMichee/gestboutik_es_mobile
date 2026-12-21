@@ -1,7 +1,7 @@
 import 'dart:ui';
 
-import 'package:foodly/helpers/constant/app_constant.dart';
-import 'package:foodly/helpers/my_widgets/my_spacing.dart';
+import 'package:selio/helpers/constant/app_constant.dart';
+import 'package:selio/helpers/my_widgets/my_spacing.dart';
 import 'package:flutter/material.dart';
 
 class BlurredBackdropImage extends StatelessWidget {

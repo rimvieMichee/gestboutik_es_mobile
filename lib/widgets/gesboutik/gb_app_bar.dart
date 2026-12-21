@@ -2,8 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:lucide_icons/lucide_icons.dart';
-import 'package:foodly/helpers/theme/app_theme.dart';
-import 'package:foodly/widgets/gesboutik/gb_colors.dart';
+import 'package:selio/helpers/theme/app_theme.dart';
+import 'package:selio/widgets/gesboutik/gb_colors.dart';
 
 /// AppBar commune à tous les écrans : fond blanc, titre aligné à gauche,
 /// fine ligne de séparation, bouton retour discret. Simple et sans dégradé.

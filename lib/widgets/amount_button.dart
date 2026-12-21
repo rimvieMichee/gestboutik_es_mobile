@@ -1,5 +1,5 @@
-import 'package:foodly/helpers/my_widgets/my_text.dart';
-import 'package:foodly/helpers/utils/ui_mixins.dart';
+import 'package:selio/helpers/my_widgets/my_text.dart';
+import 'package:selio/helpers/utils/ui_mixins.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 

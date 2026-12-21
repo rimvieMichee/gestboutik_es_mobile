@@ -1,6 +1,6 @@
 import 'dart:math';
 
-import 'package:foodly/helpers/extensions/string.dart';
+import 'package:selio/helpers/extensions/string.dart';
 
 class MyTextUtils {
   static const String _dummyText =

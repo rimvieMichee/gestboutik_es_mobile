@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:foodly/helpers/my_widgets/my_middleware.dart';
-import 'package:foodly/helpers/my_widgets/my_route.dart';
-import 'package:foodly/helpers/my_widgets/my_route_exception.dart';
-import 'package:foodly/helpers/my_widgets/my_routes.dart';
+import 'package:selio/helpers/my_widgets/my_middleware.dart';
+import 'package:selio/helpers/my_widgets/my_route.dart';
+import 'package:selio/helpers/my_widgets/my_route_exception.dart';
+import 'package:selio/helpers/my_widgets/my_routes.dart';
 
 class MyRouter {
   static T? getArgs<T>(BuildContext context) {

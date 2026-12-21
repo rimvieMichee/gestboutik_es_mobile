@@ -1,4 +1,4 @@
-import 'package:foodly/helpers/theme/admin_theme.dart';
+import 'package:selio/helpers/theme/admin_theme.dart';
 import 'package:flutter/material.dart';
 
 class MySpacing {

@@ -1,7 +1,7 @@
-import 'package:foodly/helpers/extensions/date_time_extention.dart';
-import 'package:foodly/helpers/theme/admin_theme.dart';
-import 'package:foodly/helpers/my_widgets/my_spacing.dart';
-import 'package:foodly/helpers/my_widgets/my_text_style.dart';
+import 'package:selio/helpers/extensions/date_time_extention.dart';
+import 'package:selio/helpers/theme/admin_theme.dart';
+import 'package:selio/helpers/my_widgets/my_spacing.dart';
+import 'package:selio/helpers/my_widgets/my_text_style.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 

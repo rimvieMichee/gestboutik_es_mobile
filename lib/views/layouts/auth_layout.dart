@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:get/get_state_manager/get_state_manager.dart';
-import 'package:foodly/controller/layouts/auth_layout_controller.dart';
-import 'package:foodly/helpers/theme/admin_theme.dart';
-import 'package:foodly/helpers/my_widgets/my_container.dart';
-import 'package:foodly/helpers/my_widgets/my_flex.dart';
-import 'package:foodly/helpers/my_widgets/my_flex_item.dart';
-import 'package:foodly/helpers/my_widgets/my_responsive.dart';
-import 'package:foodly/helpers/my_widgets/my_spacing.dart';
+import 'package:selio/controller/layouts/auth_layout_controller.dart';
+import 'package:selio/helpers/theme/admin_theme.dart';
+import 'package:selio/helpers/my_widgets/my_container.dart';
+import 'package:selio/helpers/my_widgets/my_flex.dart';
+import 'package:selio/helpers/my_widgets/my_flex_item.dart';
+import 'package:selio/helpers/my_widgets/my_responsive.dart';
+import 'package:selio/helpers/my_widgets/my_spacing.dart';
 
 class AuthLayout extends StatelessWidget {
   final Widget? child;

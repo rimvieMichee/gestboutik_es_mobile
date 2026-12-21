@@ -1,15 +1,15 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:foodly/widgets/gesboutik/gb_colors.dart';
-import 'package:foodly/controller/layouts/main_shell_controller.dart';
-import 'package:foodly/helpers/storage/local_storage.dart';
-import 'package:foodly/views/apps/dashboard/dashboard_screen.dart';
-import 'package:foodly/views/apps/employees/employees_screen.dart';
-import 'package:foodly/views/apps/products/products_screen.dart';
-import 'package:foodly/views/apps/sales/new_sale_screen.dart';
-import 'package:foodly/views/apps/settings/settings_page.dart';
-import 'package:foodly/widgets/bottom_bar/bottom_nav_bar.dart';
-import 'package:foodly/widgets/gesboutik/exit_guard.dart';
+import 'package:selio/widgets/gesboutik/gb_colors.dart';
+import 'package:selio/controller/layouts/main_shell_controller.dart';
+import 'package:selio/helpers/storage/local_storage.dart';
+import 'package:selio/views/apps/dashboard/dashboard_screen.dart';
+import 'package:selio/views/apps/employees/employees_screen.dart';
+import 'package:selio/views/apps/products/products_screen.dart';
+import 'package:selio/views/apps/sales/new_sale_screen.dart';
+import 'package:selio/views/apps/settings/settings_page.dart';
+import 'package:selio/widgets/bottom_bar/bottom_nav_bar.dart';
+import 'package:selio/widgets/gesboutik/exit_guard.dart';
 
 /// Coquille principale affichée après connexion.
 /// - Gestionnaire : Accueil / Produits / Vente (bouton central) / Employés / Paramètres

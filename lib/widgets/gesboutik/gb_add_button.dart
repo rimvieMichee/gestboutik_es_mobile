@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:lucide_icons/lucide_icons.dart';
-import 'package:foodly/helpers/theme/app_theme.dart';
+import 'package:selio/helpers/theme/app_theme.dart';
 
 /// Bouton d'ajout rond (icône « + » dans un cercle), en bas à droite.
 /// [aboveNavBar] relève le bouton quand l'écran est un onglet de la barre du bas.

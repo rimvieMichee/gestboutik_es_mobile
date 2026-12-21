@@ -5,7 +5,7 @@ import 'dart:ui';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
-import 'package:foodly/helpers/theme/app_theme.dart';
+import 'package:selio/helpers/theme/app_theme.dart';
 
 enum MyTextType {
   displayLarge,

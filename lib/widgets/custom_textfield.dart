@@ -1,7 +1,7 @@
-import 'package:foodly/helpers/storage/local_storage.dart';
-import 'package:foodly/helpers/utils/ui_mixins.dart';
-import 'package:foodly/helpers/my_widgets/my_spacing.dart';
-import 'package:foodly/helpers/my_widgets/my_text_style.dart';
+import 'package:selio/helpers/storage/local_storage.dart';
+import 'package:selio/helpers/utils/ui_mixins.dart';
+import 'package:selio/helpers/my_widgets/my_spacing.dart';
+import 'package:selio/helpers/my_widgets/my_text_style.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';

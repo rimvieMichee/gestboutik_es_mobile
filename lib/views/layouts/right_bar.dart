@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
-import 'package:foodly/helpers/theme/app_theme.dart';
-import 'package:foodly/helpers/theme/theme_customizer.dart';
-import 'package:foodly/helpers/utils/ui_mixins.dart';
-import 'package:foodly/helpers/my_widgets/my_spacing.dart';
-import 'package:foodly/helpers/my_widgets/my_text.dart';
-import 'package:foodly/widgets/custom_switch.dart';
+import 'package:selio/helpers/theme/app_theme.dart';
+import 'package:selio/helpers/theme/theme_customizer.dart';
+import 'package:selio/helpers/utils/ui_mixins.dart';
+import 'package:selio/helpers/my_widgets/my_spacing.dart';
+import 'package:selio/helpers/my_widgets/my_text.dart';
+import 'package:selio/widgets/custom_switch.dart';
 
 // typedef void OnLeftBarColorSchemeChange(LeftBarThemeType leftBarThemeType);
 // typedef void OnTopBarColorSchemeChange(TopBarThemeType topBarThemeType);

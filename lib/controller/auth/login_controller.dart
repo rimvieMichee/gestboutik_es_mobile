@@ -1,12 +1,12 @@
 import 'package:dio/dio.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart' hide Trans;
-import 'package:foodly/controller/my_controller.dart';
-import 'package:foodly/helpers/extensions/string.dart';
-import 'package:foodly/widgets/gesboutik/gb_dispose.dart';
-import 'package:foodly/helpers/services/auth_services.dart';
-import 'package:foodly/helpers/services/biometric_service.dart';
-import 'package:foodly/helpers/storage/local_storage.dart';
+import 'package:selio/controller/my_controller.dart';
+import 'package:selio/helpers/extensions/string.dart';
+import 'package:selio/widgets/gesboutik/gb_dispose.dart';
+import 'package:selio/helpers/services/auth_services.dart';
+import 'package:selio/helpers/services/biometric_service.dart';
+import 'package:selio/helpers/storage/local_storage.dart';
 
 /// Connexion. Les erreurs sont affichées sous le champ concerné :
 /// identifiant (champ vide, compte ou boutique désactivés, accès refusé),

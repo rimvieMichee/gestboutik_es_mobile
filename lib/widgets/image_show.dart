@@ -1,7 +1,7 @@
 import 'package:cached_network_image/cached_network_image.dart';
-import 'package:foodly/helpers/constant/app_constant.dart';
-import 'package:foodly/helpers/my_widgets/my_spacing.dart';
-import 'package:foodly/views/ui/catch_network_image.dart';
+import 'package:selio/helpers/constant/app_constant.dart';
+import 'package:selio/helpers/my_widgets/my_spacing.dart';
+import 'package:selio/views/ui/catch_network_image.dart';
 import 'package:flutter/material.dart';
 
 class GetNetworkImage extends StatefulWidget {

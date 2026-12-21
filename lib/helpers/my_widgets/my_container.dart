@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:foodly/helpers/theme/app_theme.dart';
-import 'package:foodly/helpers/my_widgets/my_spacing.dart';
+import 'package:selio/helpers/theme/app_theme.dart';
+import 'package:selio/helpers/my_widgets/my_spacing.dart';
 
 class MyContainer extends StatelessWidget {
   final Widget? child;

@@ -1,9 +1,9 @@
 import 'dart:convert';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:intl/date_symbol_data_local.dart';
-import 'package:foodly/helpers/utils/period.dart';
-import 'package:foodly/helpers/utils/report_pdf.dart';
-import 'package:foodly/models/daily_report_model.dart';
+import 'package:selio/helpers/utils/period.dart';
+import 'package:selio/helpers/utils/report_pdf.dart';
+import 'package:selio/models/daily_report_model.dart';
 
 DailyReport _sample({bool empty = false}) => DailyReport.fromJson({
       'boutique': {

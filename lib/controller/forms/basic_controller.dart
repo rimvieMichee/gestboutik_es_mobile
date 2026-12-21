@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:foodly/controller/my_controller.dart';
-import 'package:foodly/helpers/extensions/date_time_extention.dart';
+import 'package:selio/controller/my_controller.dart';
+import 'package:selio/helpers/extensions/date_time_extention.dart';
 
 enum Gender {
   male,

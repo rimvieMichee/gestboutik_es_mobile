@@ -1,7 +1,7 @@
 import 'package:dio/dio.dart';
-import 'package:foodly/helpers/remote/api_service.dart';
-import 'package:foodly/models/paginated_result.dart';
-import 'package:foodly/models/product_model.dart';
+import 'package:selio/helpers/remote/api_service.dart';
+import 'package:selio/models/paginated_result.dart';
+import 'package:selio/models/product_model.dart';
 
 const _json = <String, dynamic>{
   'Content-Type': 'application/json',

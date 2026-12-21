@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:foodly/helpers/my_widgets/my_display_type.dart';
-import 'package:foodly/helpers/my_widgets/my_screen_media.dart';
-import 'package:foodly/helpers/my_widgets/my_screen_media_type.dart';
+import 'package:selio/helpers/my_widgets/my_display_type.dart';
+import 'package:selio/helpers/my_widgets/my_screen_media.dart';
+import 'package:selio/helpers/my_widgets/my_screen_media_type.dart';
 
 class MyFlexItem extends StatelessWidget {
   final Widget child;

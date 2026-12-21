@@ -1,9 +1,9 @@
-import 'package:foodly/helpers/services/biometric_service.dart';
-import 'package:foodly/helpers/remote/api_service.dart';
-import 'package:foodly/helpers/services/realtime_service.dart';
-import 'package:foodly/helpers/services/shop_badge_service.dart';
-import 'package:foodly/helpers/storage/local_storage.dart';
-import 'package:foodly/models/user_model.dart';
+import 'package:selio/helpers/services/biometric_service.dart';
+import 'package:selio/helpers/remote/api_service.dart';
+import 'package:selio/helpers/services/realtime_service.dart';
+import 'package:selio/helpers/services/shop_badge_service.dart';
+import 'package:selio/helpers/storage/local_storage.dart';
+import 'package:selio/models/user_model.dart';
 
 const _jsonHeaders = <String, dynamic>{
   'Content-Type': 'application/json',

@@ -2,16 +2,16 @@ import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart' hide Trans;
 import 'package:lucide_icons/lucide_icons.dart';
-import 'package:foodly/helpers/extensions/string.dart';
-import 'package:foodly/helpers/services/shop_badge_service.dart';
-import 'package:foodly/helpers/services/shop_service.dart';
-import 'package:foodly/helpers/theme/app_theme.dart';
-import 'package:foodly/models/shop_model.dart';
-import 'package:foodly/views/apps/shops/shop_switch_screen.dart';
-import 'package:foodly/widgets/gesboutik/gb_colors.dart';
-import 'package:foodly/widgets/gesboutik/gb_format.dart';
-import 'package:foodly/widgets/gesboutik/gb_sheets.dart';
-import 'package:foodly/widgets/gesboutik/gb_skeleton.dart';
+import 'package:selio/helpers/extensions/string.dart';
+import 'package:selio/helpers/services/shop_badge_service.dart';
+import 'package:selio/helpers/services/shop_service.dart';
+import 'package:selio/helpers/theme/app_theme.dart';
+import 'package:selio/models/shop_model.dart';
+import 'package:selio/views/apps/shops/shop_switch_screen.dart';
+import 'package:selio/widgets/gesboutik/gb_colors.dart';
+import 'package:selio/widgets/gesboutik/gb_format.dart';
+import 'package:selio/widgets/gesboutik/gb_sheets.dart';
+import 'package:selio/widgets/gesboutik/gb_skeleton.dart';
 
 Future<void> showShopSwitcher(
   BuildContext context, {

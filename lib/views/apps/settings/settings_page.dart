@@ -1,24 +1,24 @@
-import 'package:foodly/views/apps/shops/shop_switcher_sheet.dart';
+import 'package:selio/views/apps/shops/shop_switcher_sheet.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart' hide Trans;
 import 'package:lucide_icons/lucide_icons.dart';
 import 'package:provider/provider.dart';
-import 'package:foodly/controller/apps/settings/settings_controller.dart';
-import 'package:foodly/helpers/extensions/string.dart';
-import 'package:foodly/helpers/localizations/language.dart';
-import 'package:foodly/helpers/services/biometric_service.dart';
-import 'package:foodly/helpers/storage/local_storage.dart';
-import 'package:foodly/helpers/theme/app_notifier.dart';
-import 'package:foodly/helpers/theme/app_theme.dart';
-import 'package:foodly/helpers/utils/app_snackbar.dart';
-import 'package:foodly/views/apps/settings/widget/biometric_sheet.dart';
-import 'package:foodly/views/apps/settings/widget/logout_bottom_sheet.dart';
-import 'package:foodly/views/apps/settings/widget/password_sheet.dart';
-import 'package:foodly/views/apps/settings/widget/phone_sheet.dart';
-import 'package:foodly/widgets/gesboutik/gb_app_bar.dart';
-import 'package:foodly/widgets/gesboutik/gb_colors.dart';
-import 'package:foodly/widgets/gesboutik/gb_staggered_item.dart';
+import 'package:selio/controller/apps/settings/settings_controller.dart';
+import 'package:selio/helpers/extensions/string.dart';
+import 'package:selio/helpers/localizations/language.dart';
+import 'package:selio/helpers/services/biometric_service.dart';
+import 'package:selio/helpers/storage/local_storage.dart';
+import 'package:selio/helpers/theme/app_notifier.dart';
+import 'package:selio/helpers/theme/app_theme.dart';
+import 'package:selio/helpers/utils/app_snackbar.dart';
+import 'package:selio/views/apps/settings/widget/biometric_sheet.dart';
+import 'package:selio/views/apps/settings/widget/logout_bottom_sheet.dart';
+import 'package:selio/views/apps/settings/widget/password_sheet.dart';
+import 'package:selio/views/apps/settings/widget/phone_sheet.dart';
+import 'package:selio/widgets/gesboutik/gb_app_bar.dart';
+import 'package:selio/widgets/gesboutik/gb_colors.dart';
+import 'package:selio/widgets/gesboutik/gb_staggered_item.dart';
 
 /// Paramètres : en-tête (avatar, nom, rôle) puis une seule carte qui regroupe
 /// toutes les lignes, séparées par de fins traits : icône, titre, sous-titre

@@ -1,18 +1,18 @@
-import 'package:foodly/helpers/extensions/string.dart';
+import 'package:selio/helpers/extensions/string.dart';
 import 'dart:io';
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
-import 'package:foodly/widgets/gesboutik/gb_colors.dart';
+import 'package:selio/widgets/gesboutik/gb_colors.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart' hide Trans;
 import 'package:image_picker/image_picker.dart';
 import 'package:lucide_icons/lucide_icons.dart';
-import 'package:foodly/controller/apps/products/products_controller.dart';
-import 'package:foodly/helpers/theme/app_theme.dart';
-import 'package:foodly/helpers/utils/app_snackbar.dart';
-import 'package:foodly/models/product_model.dart';
-import 'package:foodly/widgets/gesboutik/gb_app_bar.dart';
-import 'package:foodly/widgets/gesboutik/gb_format.dart';
+import 'package:selio/controller/apps/products/products_controller.dart';
+import 'package:selio/helpers/theme/app_theme.dart';
+import 'package:selio/helpers/utils/app_snackbar.dart';
+import 'package:selio/models/product_model.dart';
+import 'package:selio/widgets/gesboutik/gb_app_bar.dart';
+import 'package:selio/widgets/gesboutik/gb_format.dart';
 
 class ProductFormScreen extends StatefulWidget {
   const ProductFormScreen({super.key});

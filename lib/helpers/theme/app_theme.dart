@@ -5,9 +5,9 @@
 
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
-import 'package:foodly/helpers/theme/custom_theme.dart';
-import 'package:foodly/helpers/theme/theme_type.dart';
-import 'package:foodly/helpers/my_widgets/my_text_style.dart';
+import 'package:selio/helpers/theme/custom_theme.dart';
+import 'package:selio/helpers/theme/theme_type.dart';
+import 'package:selio/helpers/my_widgets/my_text_style.dart';
 
 export 'custom_theme.dart';
 export 'navigation_theme.dart';

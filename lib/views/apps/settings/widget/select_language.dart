@@ -3,14 +3,14 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart' hide Trans;
 import 'package:lucide_icons/lucide_icons.dart';
 import 'package:provider/provider.dart';
-import 'package:foodly/controller/apps/settings/settings_controller.dart';
-import 'package:foodly/helpers/extensions/string.dart';
-import 'package:foodly/helpers/localizations/language.dart';
-import 'package:foodly/helpers/storage/local_storage.dart';
-import 'package:foodly/helpers/theme/app_notifier.dart';
-import 'package:foodly/helpers/theme/app_theme.dart';
-import 'package:foodly/widgets/gesboutik/gb_app_bar.dart';
-import 'package:foodly/widgets/gesboutik/gb_colors.dart';
+import 'package:selio/controller/apps/settings/settings_controller.dart';
+import 'package:selio/helpers/extensions/string.dart';
+import 'package:selio/helpers/localizations/language.dart';
+import 'package:selio/helpers/storage/local_storage.dart';
+import 'package:selio/helpers/theme/app_notifier.dart';
+import 'package:selio/helpers/theme/app_theme.dart';
+import 'package:selio/widgets/gesboutik/gb_app_bar.dart';
+import 'package:selio/widgets/gesboutik/gb_colors.dart';
 
 /// Choix de la langue (Français / Mooré). S'ouvre par-dessus les Paramètres ;
 /// le bouton retour (barre ou geste système) revient simplement à l'écran précédent.

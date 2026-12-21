@@ -1,4 +1,4 @@
-package com.example.foodly
+package com.rim.selio
 
 import io.flutter.embedding.android.FlutterFragmentActivity
 

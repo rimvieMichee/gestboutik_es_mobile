@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:foodly/controller/forms/basic_controller.dart';
-import 'package:foodly/controller/my_controller.dart';
-import 'package:foodly/helpers/my_widgets/my_field_validator.dart';
-import 'package:foodly/helpers/my_widgets/my_form_validator.dart';
-import 'package:foodly/helpers/my_widgets/my_validators.dart';
+import 'package:selio/controller/forms/basic_controller.dart';
+import 'package:selio/controller/my_controller.dart';
+import 'package:selio/helpers/my_widgets/my_field_validator.dart';
+import 'package:selio/helpers/my_widgets/my_form_validator.dart';
+import 'package:selio/helpers/my_widgets/my_validators.dart';
 
 class GenderValidator extends MyFieldValidatorRule<Gender> {
   @override

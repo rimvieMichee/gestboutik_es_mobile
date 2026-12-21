@@ -1,5 +1,5 @@
 import 'package:get/get_state_manager/get_state_manager.dart';
-import 'package:foodly/helpers/theme/theme_customizer.dart';
+import 'package:selio/helpers/theme/theme_customizer.dart';
 
 abstract class MyController extends GetxController {
   @override

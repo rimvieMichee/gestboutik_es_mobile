@@ -2,7 +2,7 @@ import 'dart:io';
 import 'package:flutter/services.dart';
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'package:local_auth/local_auth.dart';
-import 'package:foodly/helpers/storage/local_storage.dart';
+import 'package:selio/helpers/storage/local_storage.dart';
 
 /// Résultat d'un contrôle de disponibilité de la biométrie sur l'appareil.
 enum BiometricStatus { available, notSupported, notEnrolled }

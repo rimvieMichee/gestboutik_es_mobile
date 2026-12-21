@@ -1,5 +1,5 @@
 import 'package:get/get.dart';
-import 'package:foodly/helpers/storage/local_storage.dart';
+import 'package:selio/helpers/storage/local_storage.dart';
 
 /// Contrôleur de la coquille principale (bottom nav) affichée après connexion.
 class MainShellController extends GetxController {

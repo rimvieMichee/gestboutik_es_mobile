@@ -1,4 +1,4 @@
-# 🍽️ Application Serveur Restaurant - Foodly
+# 🍽️ Application Serveur Restaurant - SELIO
 
 ## 📱 Vue d'ensemble
 

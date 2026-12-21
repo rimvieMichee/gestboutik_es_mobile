@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:foodly/helpers/theme/app_theme.dart';
+import 'package:selio/helpers/theme/app_theme.dart';
 
 extension IntUtil on int {
   String textFromSeconds(

@@ -1,7 +1,7 @@
 import 'dart:io';
 
-import 'package:foodly/helpers/extensions/string.dart';
-import 'package:foodly/helpers/theme/admin_theme.dart';
+import 'package:selio/helpers/extensions/string.dart';
+import 'package:selio/helpers/theme/admin_theme.dart';
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 import 'package:get/route_manager.dart';
 

@@ -1,6 +1,6 @@
 import 'dart:developer';
 
-import 'package:foodly/helpers/my_widgets/my_exception.dart';
+import 'package:selio/helpers/my_widgets/my_exception.dart';
 
 class BaseException extends MyException {
   StackTrace? stackTrace;
