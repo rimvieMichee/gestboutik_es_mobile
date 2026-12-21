@@ -1,5 +1,6 @@
 import 'package:selio/helpers/services/biometric_service.dart';
 import 'package:selio/helpers/remote/api_service.dart';
+import 'package:selio/helpers/services/push_service.dart';
 import 'package:selio/helpers/services/realtime_service.dart';
 import 'package:selio/helpers/services/shop_badge_service.dart';
 import 'package:selio/helpers/storage/local_storage.dart';
@@ -43,6 +44,8 @@ class AuthService {
 
     isLoggedIn = true;
     RealtimeService.instance.connect();
+    // Notifications push : sans attendre, et sans jamais bloquer la connexion.
+    PushService.registerDevice();
     return user;
   }
 
@@ -83,6 +86,7 @@ class AuthService {
 
   static Future<void> logout() async {
     ShopBadgeService.reset();
+    await PushService.unregisterDevice();
     final refreshToken = LocalStorage.getRefreshToken();
     if (refreshToken != null) {
       try {

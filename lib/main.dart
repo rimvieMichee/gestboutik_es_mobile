@@ -18,6 +18,7 @@ import 'helpers/localizations/translator.dart';
 import 'helpers/logger/logger.dart';
 import 'helpers/remote/api_service.dart';
 import 'helpers/remote/local_notification.dart';
+import 'helpers/services/push_service.dart';
 import 'helpers/services/auth_services.dart';
 import 'helpers/services/navigation_service.dart';
 import 'helpers/storage/local_storage.dart';
@@ -54,6 +55,7 @@ Future<void> main() async {
   );
   if (!kIsWeb) {
     LocalNotification().initialize();
+    PushService.init();
   }
 
   runApp(
