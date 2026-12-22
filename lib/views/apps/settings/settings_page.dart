@@ -206,6 +206,35 @@ class SettingScreen extends StatelessWidget {
           if (controller.biometricSupported.value) _biometricTile(context, c),
         ]
       ),
+      if (_isManager && controller.alertsLoaded.value)
+        (
+          'settings_notifications'.tr(),
+          [
+            _alertTile(c,
+                icon: LucideIcons.packageX,
+                title: 'alert_stock'.tr(),
+                subtitle: 'alert_stock_desc'.tr(),
+                flag: controller.alertStock,
+                key: 'stock'),
+            _alertTile(c,
+                icon: LucideIcons.creditCard,
+                title: 'alert_credits'.tr(),
+                subtitle: 'alert_credits_desc'.tr(),
+                flag: controller.alertCredits,
+                key: 'credits'),
+            _alertTile(c,
+                icon: LucideIcons.barChart3,
+                title: 'alert_summary'.tr(),
+                subtitle: 'alert_summary_desc'.tr(),
+                flag: controller.alertSummary,
+                key: 'summary'),
+            Padding(
+              padding: EdgeInsets.only(top: 4.h, bottom: 8.h),
+              child: Text('alerts_always_note'.tr(),
+                  style: TextStyle(fontSize: 12.sp, color: c.subtext)),
+            ),
+          ]
+        ),
       (
         'settings_activity'.tr(),
         [
@@ -360,6 +389,30 @@ class SettingScreen extends StatelessWidget {
           ],
         ),
       ),
+    );
+  }
+
+  // ------------------------------------------------------------ alertes push
+
+  Widget _alertTile(
+    GbColors c, {
+    required IconData icon,
+    required String title,
+    required String subtitle,
+    required RxBool flag,
+    required String key,
+  }) {
+    return _tile(
+      c,
+      icon: icon,
+      title: title,
+      subtitle: subtitle,
+      trailing: Switch.adaptive(
+        value: flag.value,
+        activeColor: AppTheme.theme.colorScheme.primary,
+        onChanged: (v) => controller.setAlert(key, v),
+      ),
+      onTap: () => controller.setAlert(key, !flag.value),
     );
   }
 

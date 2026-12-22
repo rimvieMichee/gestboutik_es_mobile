@@ -401,5 +401,14 @@
   "dark_mode": "Mode sombre",
   "settings_preferences": "Préférences",
   "settings_activity": "Activité",
-  "settings_account": "Compte"
+  "settings_account": "Compte",
+  "settings_notifications": "Notifications",
+  "alert_stock": "Stock bas et ruptures",
+  "alert_stock_desc": "Quand un produit passe sous son seuil ou tombe à zéro",
+  "alert_credits": "Crédits",
+  "alert_credits_desc": "Ventes à crédit de vos employés et crédits impayés",
+  "alert_summary": "Résumé du soir",
+  "alert_summary_desc": "Ventes et encaissements de la journée, à 19 h",
+  "alerts_always_note": "Les messages de l'équipe SELIO et les alertes de sécurité du compte arrivent toujours.",
+  "alerts_save_failed": "Réglage non enregistré. Vérifiez votre connexion et réessayez."
 }

@@ -1,6 +1,7 @@
 import 'package:selio/helpers/localizations/language.dart';
 import 'package:dio/dio.dart';
 import 'package:selio/helpers/extensions/string.dart';
+import 'package:selio/helpers/services/alert_preferences_service.dart';
 import 'package:selio/helpers/services/auth_services.dart';
 import 'package:selio/helpers/services/biometric_service.dart';
 import 'package:selio/helpers/remote/api_service.dart';
@@ -24,14 +25,58 @@ class SettingsController extends GetxController {
   final RxBool biometricEnabled = false.obs;
   final RxBool biometricBusy = false.obs;
 
+  /// Alertes push facultatives (gestionnaire). Affichées une fois chargées.
+  final RxBool alertsLoaded = false.obs;
+  final RxBool alertStock = true.obs;
+  final RxBool alertCredits = true.obs;
+  final RxBool alertSummary = true.obs;
+
   @override
   void onInit() {
     super.onInit();
+    if (LocalStorage.getUserRole() == 'ADMIN') _loadAlerts();
     final code = LocalStorage.getLanguage();
     final index =
         Language.languages.indexWhere((l) => l.locale.languageCode == code);
     selectedLanguageIndex.value = index < 0 ? 0 : index;
     _loadBiometric();
+  }
+
+  Future<void> _loadAlerts() async {
+    try {
+      _applyAlerts(await AlertPreferencesService.get());
+      alertsLoaded.value = true;
+    } catch (_) {
+      // Serveur pas à jour ou hors ligne : la section reste masquée.
+    }
+  }
+
+  void _applyAlerts(AlertPreferences p) {
+    alertStock.value = p.stock;
+    alertCredits.value = p.credits;
+    alertSummary.value = p.summary;
+  }
+
+  RxBool _alertFlag(String key) => switch (key) {
+        'stock' => alertStock,
+        'credits' => alertCredits,
+        _ => alertSummary,
+      };
+
+  /// Applique le choix tout de suite, puis l'enregistre ; en cas d'échec on
+  /// revient à l'état précédent pour que l'écran dise toujours vrai.
+  Future<void> setAlert(String key, bool value) async {
+    final flag = _alertFlag(key);
+    final previous = flag.value;
+    flag.value = value;
+    try {
+      _applyAlerts(await AlertPreferencesService.set(key, value));
+    } catch (_) {
+      flag.value = previous;
+      appSnackbar(
+          message: 'alerts_save_failed'.tr(),
+          snackbarState: SnackbarState.warning);
+    }
   }
 
   Future<void> _loadBiometric() async {

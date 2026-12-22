@@ -392,5 +392,14 @@
   "dark_mode": "Dark mode",
   "settings_preferences": "Preferences",
   "settings_activity": "Activity",
-  "settings_account": "Account"
+  "settings_account": "Account",
+  "settings_notifications": "Notifications",
+  "alert_stock": "Low stock and stock-outs",
+  "alert_stock_desc": "When a product drops below its threshold or runs out",
+  "alert_credits": "Credit sales",
+  "alert_credits_desc": "Credit sales by your employees and overdue credits",
+  "alert_summary": "Evening summary",
+  "alert_summary_desc": "The day's sales and collections, at 7 pm",
+  "alerts_always_note": "Messages from the SELIO team and account security alerts are always delivered.",
+  "alerts_save_failed": "Setting not saved. Check your connection and try again."
 }
